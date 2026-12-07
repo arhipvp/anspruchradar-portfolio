@@ -1,0 +1,4116 @@
+openapi: 3.0.3
+info:
+  title: AnspruchRadar API
+  version: 0.1.0
+  description: Public catalogue, stateless guest discovery and case checks; closed
+    local accounts, Radar and owner-only encrypted history. Production account routes
+    remain closed pending G3.
+paths:
+  /api/v1/account/close/:
+    post:
+      operationId: api_v1_account_close_create
+      parameters:
+      - in: header
+        name: Idempotency-Key
+        schema:
+          type: string
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CloseInput'
+        required: true
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '202':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ClosureDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/account/export/:
+    post:
+      operationId: api_v1_account_export_create
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: string
+                format: binary
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/analytics/consent/:
+    get:
+      operationId: api_v1_analytics_consent_retrieve
+      parameters:
+      - in: query
+        name: csrf
+        schema:
+          type: string
+          enum:
+          - '0'
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - measurement
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ConsentDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    put:
+      operationId: api_v1_analytics_consent_update
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - measurement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChoiceInput'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ConsentDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/analytics/events/:
+    post:
+      operationId: api_v1_analytics_events_create
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - measurement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/EventInput'
+        required: true
+      responses:
+        '202':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AcceptedDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/cases/:
+    get:
+      operationId: cases_list
+      parameters:
+      - in: query
+        name: company_id
+        schema:
+          type: string
+          format: uuid
+      - in: query
+        name: cursor
+        schema:
+          type: string
+        description: Opaque next cursor, bound to query and locale.
+      - in: query
+        name: limit
+        schema:
+          type: integer
+        description: 1–50; default 20.
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - cases
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CasePage'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/cases/{id}/:
+    get:
+      operationId: api_v1_cases_retrieve
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+        description: Opaque next cursor, bound to query and locale.
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: limit
+        schema:
+          type: integer
+        description: 1–50; default 20.
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - cases
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CaseDetail'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/cases/{id}/check/:
+    get:
+      operationId: case_check_start
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - checks
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckResponse'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+    post:
+      operationId: case_check_evaluate
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - checks
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CheckInput'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckResponse'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+  /api/v1/cases/by-slug/{slug}/:
+    get:
+      operationId: api_v1_cases_by_slug_retrieve
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+        description: Opaque next cursor, bound to query and locale.
+      - in: query
+        name: limit
+        schema:
+          type: integer
+        description: 1–50; default 20.
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      - in: path
+        name: slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - cases
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CaseDetail'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/companies/:
+    get:
+      operationId: companies_list
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+        description: Opaque next cursor, bound to query and locale.
+      - in: query
+        name: limit
+        schema:
+          type: integer
+        description: 1–50; default 20.
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      - in: query
+        name: q
+        schema:
+          type: string
+        description: At most 200 characters.
+      tags:
+      - catalogue
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CompanyPage'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/companies/{id}/:
+    get:
+      operationId: api_v1_companies_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - catalogue
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Company'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/companies/by-slug/{slug}/:
+    get:
+      operationId: api_v1_companies_by_slug_retrieve
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      - in: path
+        name: slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - catalogue
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Company'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/discovery/:
+    get:
+      operationId: discovery_start
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - discovery
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DiscoveryResponse'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+    post:
+      operationId: discovery_evaluate
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - discovery
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DiscoveryPageInput'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DiscoveryResponse'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+  /api/v1/discovery/handoff/:
+    post:
+      operationId: discovery_handoff
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - discovery
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DiscoveryHandoffInput'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DiscoveryHandoffResponse'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+  /api/v1/discovery/options/:
+    post:
+      operationId: discovery_options
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+        description: Defaults to de.
+      tags:
+      - discovery
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DiscoveryOptionsInput'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DiscoveryOptionsResponse'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckError'
+          description: ''
+  /api/v1/editorial-signals/:
+    get:
+      operationId: api_v1_editorial_signals_retrieve
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - signals
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CsrfDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    post:
+      operationId: api_v1_editorial_signals_create
+      parameters:
+      - in: header
+        name: Idempotency-Key
+        schema:
+          type: string
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - signals
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SignalInput'
+        required: true
+      responses:
+        '202':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SignalDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/email-unsubscribe/:
+    get:
+      operationId: api_v1_email_unsubscribe_retrieve
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - email
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CsrfDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    post:
+      operationId: api_v1_email_unsubscribe_create
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - email
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UnsubscribeInput'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UnsubscribeDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/notifications/:
+    get:
+      operationId: api_v1_notifications_retrieve
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+      - in: query
+        name: limit
+        schema:
+          type: integer
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NotificationPage'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/notifications/{id}/:
+    patch:
+      operationId: api_v1_notifications_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedReadInput'
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NotificationDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    delete:
+      operationId: api_v1_notifications_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '204':
+          description: No response body
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/preferences/:
+    get:
+      operationId: api_v1_preferences_retrieve
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PreferenceDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    patch:
+      operationId: api_v1_preferences_partial_update
+      parameters:
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedPreferenceInput'
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PreferenceDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/saved-checks/:
+    get:
+      operationId: saved_checks_list
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+      - in: query
+        name: limit
+        schema:
+          type: integer
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedPage'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    post:
+      operationId: api_v1_saved_checks_create
+      parameters:
+      - in: header
+        name: Idempotency-Key
+        schema:
+          type: string
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SavedInput'
+        required: true
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedDTO'
+          description: ''
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/saved-checks/{id}/:
+    get:
+      operationId: api_v1_saved_checks_retrieve
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: limit
+        schema:
+          type: integer
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    patch:
+      operationId: api_v1_saved_checks_partial_update
+      parameters:
+      - in: header
+        name: If-Match
+        schema:
+          type: string
+        required: true
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedSavedInput'
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SavedDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    delete:
+      operationId: api_v1_saved_checks_destroy
+      parameters:
+      - in: header
+        name: If-Match
+        schema:
+          type: string
+        required: true
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '204':
+          description: No response body
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/saved-checks/{id}/recheck/:
+    post:
+      operationId: api_v1_saved_checks_recheck_create
+      parameters:
+      - in: header
+        name: If-Match
+        schema:
+          type: string
+        required: true
+      - in: path
+        name: id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RecheckInput'
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RecheckDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/watches/:
+    get:
+      operationId: api_v1_watches_retrieve
+      parameters:
+      - in: query
+        name: cursor
+        schema:
+          type: string
+      - in: query
+        name: limit
+        schema:
+          type: integer
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/WatchPage'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /api/v1/watches/{company_id}/:
+    put:
+      operationId: api_v1_watches_update
+      parameters:
+      - in: path
+        name: company_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WatchInput'
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/WatchDTO'
+          description: ''
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+    delete:
+      operationId: api_v1_watches_destroy
+      parameters:
+      - in: path
+        name: company_id
+        schema:
+          type: string
+          format: uuid
+        required: true
+      - in: query
+        name: locale
+        schema:
+          type: string
+          enum:
+          - de
+          - en
+      tags:
+      - private
+      security:
+      - cookieAuth: []
+      - {}
+      responses:
+        '204':
+          description: No response body
+        '400':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '401':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '403':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '409':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '429':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+          description: ''
+  /health/live/:
+    get:
+      operationId: health_live_retrieve
+      tags:
+      - operations
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+          description: ''
+  /health/operations/:
+    get:
+      operationId: health_operations_retrieve
+      tags:
+      - operations
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+          description: ''
+  /health/ready/:
+    get:
+      operationId: health_ready_retrieve
+      tags:
+      - operations
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+          description: ''
+        '503':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+          description: ''
+components:
+  schemas:
+    AcceptedDTO:
+      type: object
+      properties:
+        accepted:
+          type: boolean
+      required:
+      - accepted
+    Action:
+      type: object
+      properties:
+        label:
+          type: string
+        availability:
+          $ref: '#/components/schemas/AvailabilityEnum'
+        state:
+          $ref: '#/components/schemas/ActionStateEnum'
+        official_url:
+          type: string
+          format: uri
+          nullable: true
+        deadlines:
+          type: array
+          items:
+            $ref: '#/components/schemas/Deadline'
+      required:
+      - availability
+      - deadlines
+      - label
+      - official_url
+      - state
+    ActionStateEnum:
+      enum:
+      - open
+      - closed
+      - unknown
+      - stale
+      - today
+      - expired
+      type: string
+      description: |-
+        * `open` - open
+        * `closed` - closed
+        * `unknown` - unknown
+        * `stale` - stale
+        * `today` - today
+        * `expired` - expired
+    AvailabilityEnum:
+      enum:
+      - open
+      - closed
+      - unknown
+      type: string
+      description: |-
+        * `open` - open
+        * `closed` - closed
+        * `unknown` - unknown
+    CaseDetail:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        summary:
+          type: string
+        paths:
+          $ref: '#/components/schemas/Paths'
+        kind:
+          $ref: '#/components/schemas/KindEnum'
+        check_available:
+          type: boolean
+        process_status:
+          type: string
+        confirmation:
+          type: string
+        source_freshness:
+          $ref: '#/components/schemas/SourceFreshnessEnum'
+        reviewed_at:
+          type: string
+          format: date-time
+          nullable: true
+        review_due_at:
+          type: string
+          format: date-time
+          nullable: true
+        updated_at:
+          type: string
+          format: date-time
+        indexing_allowed:
+          type: boolean
+        companies:
+          type: array
+          items:
+            $ref: '#/components/schemas/CompanyContext'
+        actions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Action'
+        conditions:
+          type: string
+        limitations:
+          type: string
+        next_step:
+          type: string
+        products:
+          type: array
+          items:
+            $ref: '#/components/schemas/Context'
+        legal_entities:
+          type: array
+          items:
+            $ref: '#/components/schemas/Context'
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+        events:
+          $ref: '#/components/schemas/EventPage'
+      required:
+      - actions
+      - check_available
+      - companies
+      - conditions
+      - confirmation
+      - events
+      - id
+      - indexing_allowed
+      - kind
+      - legal_entities
+      - limitations
+      - next_step
+      - paths
+      - process_status
+      - products
+      - review_due_at
+      - reviewed_at
+      - source_freshness
+      - sources
+      - summary
+      - title
+      - updated_at
+    CasePage:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/CasePreview'
+        next:
+          type: string
+          nullable: true
+      required:
+      - next
+      - results
+    CasePreview:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        summary:
+          type: string
+        paths:
+          $ref: '#/components/schemas/Paths'
+        kind:
+          $ref: '#/components/schemas/KindEnum'
+        check_available:
+          type: boolean
+        process_status:
+          type: string
+        confirmation:
+          type: string
+        source_freshness:
+          $ref: '#/components/schemas/SourceFreshnessEnum'
+        reviewed_at:
+          type: string
+          format: date-time
+          nullable: true
+        review_due_at:
+          type: string
+          format: date-time
+          nullable: true
+        updated_at:
+          type: string
+          format: date-time
+        indexing_allowed:
+          type: boolean
+        companies:
+          type: array
+          items:
+            $ref: '#/components/schemas/CompanyContext'
+        actions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Action'
+      required:
+      - actions
+      - check_available
+      - companies
+      - confirmation
+      - id
+      - indexing_allowed
+      - kind
+      - paths
+      - process_status
+      - review_due_at
+      - reviewed_at
+      - source_freshness
+      - summary
+      - title
+      - updated_at
+    CheckError:
+      type: object
+      properties:
+        code:
+          type: string
+        message:
+          type: string
+        request_id:
+          type: string
+        field_errors:
+          type: object
+          additionalProperties:
+            type: string
+      required:
+      - code
+      - message
+      - request_id
+    CheckInput:
+      type: object
+      properties:
+        definition_version:
+          type: string
+          format: uuid
+        mode:
+          $ref: '#/components/schemas/ModeEnum'
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+      required:
+      - answers
+      - definition_version
+      - mode
+    CheckResponse:
+      type: object
+      properties:
+        definition_version:
+          type: string
+          format: uuid
+        revision_number:
+          type: integer
+        csrf_token:
+          type: string
+        mode:
+          $ref: '#/components/schemas/ModeEnum'
+        state:
+          $ref: '#/components/schemas/FlowStateEnum'
+        canonical_answers:
+          type: object
+          additionalProperties:
+            nullable: true
+        visited_question_ids:
+          type: array
+          items:
+            type: string
+        questions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Question'
+        question:
+          allOf:
+          - $ref: '#/components/schemas/Question'
+          nullable: true
+        result:
+          allOf:
+          - $ref: '#/components/schemas/CheckResult'
+          nullable: true
+      required:
+      - canonical_answers
+      - csrf_token
+      - definition_version
+      - mode
+      - question
+      - questions
+      - result
+      - revision_number
+      - state
+      - visited_question_ids
+    CheckResult:
+      type: object
+      properties:
+        outcome:
+          $ref: '#/components/schemas/OutcomeEnum'
+        explanation:
+          type: string
+        reasons:
+          type: array
+          items:
+            $ref: '#/components/schemas/Reason'
+        source_freshness:
+          $ref: '#/components/schemas/SourceFreshnessEnum'
+        process_status:
+          type: string
+        reviewed_at:
+          type: string
+          format: date-time
+          nullable: true
+        as_of:
+          type: string
+          format: date-time
+        next_step:
+          type: string
+        limitations:
+          type: string
+        actions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Action'
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+        estimate_available:
+          type: boolean
+        estimate:
+          allOf:
+          - $ref: '#/components/schemas/Estimate'
+          nullable: true
+        estimate_note:
+          type: string
+          nullable: true
+      required:
+      - actions
+      - as_of
+      - estimate
+      - estimate_available
+      - estimate_note
+      - explanation
+      - limitations
+      - next_step
+      - outcome
+      - process_status
+      - reasons
+      - reviewed_at
+      - source_freshness
+      - sources
+    ChoiceInput:
+      type: object
+      properties:
+        notice_version:
+          type: string
+          default: ''
+          maxLength: 64
+        allowed:
+          type: boolean
+        adult:
+          type: boolean
+          default: false
+        revision:
+          type: integer
+          minimum: 0
+        context:
+          type: string
+          maxLength: 44
+      required:
+      - allowed
+      - context
+      - revision
+    CloseInput:
+      type: object
+      properties:
+        confirm:
+          type: boolean
+        expected_owner_id:
+          type: string
+          format: uuid
+      required:
+      - confirm
+      - expected_owner_id
+    ClosureDTO:
+      type: object
+      properties:
+        access_revoked:
+          type: boolean
+        cleanup:
+          type: string
+        due_at:
+          type: string
+          format: date-time
+      required:
+      - access_revoked
+      - cleanup
+      - due_at
+    Company:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        paths:
+          $ref: '#/components/schemas/Paths'
+        description:
+          type: string
+        aliases:
+          type: array
+          items:
+            type: string
+        products:
+          type: array
+          items:
+            $ref: '#/components/schemas/Product'
+        indexing_allowed:
+          type: boolean
+        updated_at:
+          type: string
+          format: date-time
+      required:
+      - aliases
+      - description
+      - id
+      - indexing_allowed
+      - name
+      - paths
+      - products
+      - updated_at
+    CompanyContext:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        paths:
+          $ref: '#/components/schemas/Paths'
+      required:
+      - id
+      - name
+      - paths
+    CompanyPage:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Company'
+        next:
+          type: string
+          nullable: true
+      required:
+      - next
+      - results
+    ConditionStateEnum:
+      enum:
+      - 'true'
+      - 'false'
+      - unknown
+      type: string
+      description: |-
+        * `true` - true
+        * `false` - false
+        * `unknown` - unknown
+    ConsentDTO:
+      type: object
+      properties:
+        notice_version:
+          type: string
+        enabled:
+          type: boolean
+        allowed:
+          type: boolean
+        revision:
+          type: integer
+        context:
+          type: string
+        grant:
+          type: string
+          format: uuid
+          nullable: true
+        expires_at:
+          type: string
+          format: date-time
+          nullable: true
+        withdrawal_pending:
+          type: boolean
+        erasure_pending:
+          type: boolean
+        csrf_token:
+          type: string
+      required:
+      - allowed
+      - context
+      - csrf_token
+      - enabled
+      - erasure_pending
+      - expires_at
+      - grant
+      - notice_version
+      - revision
+      - withdrawal_pending
+    Context:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+      required:
+      - id
+      - name
+    CsrfDTO:
+      type: object
+      properties:
+        csrf_token:
+          type: string
+      required:
+      - csrf_token
+    CurrencyEnum:
+      enum:
+      - EUR
+      type: string
+      description: '* `EUR` - EUR'
+    Deadline:
+      type: object
+      properties:
+        precision:
+          $ref: '#/components/schemas/PrecisionEnum'
+        date:
+          type: string
+          format: date
+          nullable: true
+        instant:
+          type: string
+          format: date-time
+          nullable: true
+        timezone:
+          type: string
+        state:
+          $ref: '#/components/schemas/DeadlineStateEnum'
+      required:
+      - date
+      - instant
+      - precision
+      - state
+      - timezone
+    DeadlineStateEnum:
+      enum:
+      - future
+      - today
+      - expired
+      - unconfirmed
+      type: string
+      description: |-
+        * `future` - future
+        * `today` - today
+        * `expired` - expired
+        * `unconfirmed` - unconfirmed
+    DiscoveryCandidate:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        summary:
+          type: string
+        paths:
+          $ref: '#/components/schemas/Paths'
+        kind:
+          $ref: '#/components/schemas/KindEnum'
+        check_available:
+          type: boolean
+        process_status:
+          type: string
+        confirmation:
+          type: string
+        source_freshness:
+          $ref: '#/components/schemas/SourceFreshnessEnum'
+        reviewed_at:
+          type: string
+          format: date-time
+          nullable: true
+        review_due_at:
+          type: string
+          format: date-time
+          nullable: true
+        updated_at:
+          type: string
+          format: date-time
+        indexing_allowed:
+          type: boolean
+        companies:
+          type: array
+          items:
+            $ref: '#/components/schemas/CompanyContext'
+        actions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Action'
+        case_definition_version:
+          type: string
+          format: uuid
+        selection_state:
+          $ref: '#/components/schemas/SelectionStateEnum'
+        reasons:
+          type: array
+          items:
+            $ref: '#/components/schemas/Reason'
+        products:
+          type: array
+          items:
+            $ref: '#/components/schemas/Context'
+        legal_entities:
+          type: array
+          items:
+            $ref: '#/components/schemas/Context'
+      required:
+      - actions
+      - case_definition_version
+      - check_available
+      - companies
+      - confirmation
+      - id
+      - indexing_allowed
+      - kind
+      - legal_entities
+      - paths
+      - process_status
+      - products
+      - reasons
+      - review_due_at
+      - reviewed_at
+      - selection_state
+      - source_freshness
+      - summary
+      - title
+      - updated_at
+    DiscoveryHandoffInput:
+      type: object
+      properties:
+        definition_version:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+        case_id:
+          type: string
+          format: uuid
+        case_definition_version:
+          type: string
+          format: uuid
+      required:
+      - answers
+      - case_definition_version
+      - case_id
+      - definition_version
+    DiscoveryHandoffResponse:
+      type: object
+      properties:
+        definition_version:
+          type: string
+        csrf_token:
+          type: string
+        case_id:
+          type: string
+          format: uuid
+        case_definition_version:
+          type: string
+          format: uuid
+        title:
+          type: string
+        paths:
+          type: object
+          additionalProperties:
+            type: string
+        proposals:
+          type: array
+          items:
+            $ref: '#/components/schemas/Proposal'
+      required:
+      - case_definition_version
+      - case_id
+      - csrf_token
+      - definition_version
+      - paths
+      - proposals
+      - title
+    DiscoveryOption:
+      type: object
+      properties:
+        value:
+          type: string
+        label:
+          type: string
+        detail:
+          type: string
+      required:
+      - label
+      - value
+    DiscoveryOptionsInput:
+      type: object
+      properties:
+        definition_version:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+        limit:
+          type: integer
+          maximum: 50
+          minimum: 1
+          default: 20
+        cursor:
+          type: string
+          nullable: true
+          maxLength: 4096
+        question_id:
+          type: string
+          maxLength: 48
+        q:
+          type: string
+          default: ''
+          maxLength: 200
+      required:
+      - answers
+      - definition_version
+      - question_id
+    DiscoveryOptionsResponse:
+      type: object
+      properties:
+        definition_version:
+          type: string
+        csrf_token:
+          type: string
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscoveryOption'
+        next:
+          type: string
+          nullable: true
+        selected_options:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscoveryOption'
+      required:
+      - csrf_token
+      - definition_version
+      - next
+      - results
+      - selected_options
+    DiscoveryPageInput:
+      type: object
+      properties:
+        definition_version:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+        limit:
+          type: integer
+          maximum: 50
+          minimum: 1
+          default: 20
+        cursor:
+          type: string
+          nullable: true
+          maxLength: 4096
+      required:
+      - answers
+      - definition_version
+    DiscoveryQuestion:
+      type: object
+      properties:
+        id:
+          type: string
+        answer_type:
+          $ref: '#/components/schemas/DiscoveryQuestionAnswerTypeEnum'
+        label:
+          type: string
+        help:
+          type: string
+        options:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscoveryOption'
+        minimum:
+          type: string
+          nullable: true
+        maximum:
+          type: string
+          nullable: true
+        scale:
+          type: integer
+          nullable: true
+        options_next:
+          type: string
+          nullable: true
+        selected_options:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscoveryOption'
+      required:
+      - answer_type
+      - help
+      - id
+      - label
+      - maximum
+      - minimum
+      - options
+      - options_next
+      - scale
+      - selected_options
+    DiscoveryQuestionAnswerTypeEnum:
+      enum:
+      - services
+      - companies
+      - bool
+      - enum
+      - list
+      - date
+      - integer
+      - decimal
+      type: string
+      description: |-
+        * `services` - services
+        * `companies` - companies
+        * `bool` - bool
+        * `enum` - enum
+        * `list` - list
+        * `date` - date
+        * `integer` - integer
+        * `decimal` - decimal
+    DiscoveryResponse:
+      type: object
+      properties:
+        definition_version:
+          type: string
+        csrf_token:
+          type: string
+        configured:
+          type: boolean
+        state:
+          $ref: '#/components/schemas/FlowStateEnum'
+        canonical_answers:
+          type: object
+          additionalProperties:
+            nullable: true
+        visited_question_ids:
+          type: array
+          items:
+            type: string
+        questions:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscoveryQuestion'
+        question:
+          allOf:
+          - $ref: '#/components/schemas/DiscoveryQuestion'
+          nullable: true
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscoveryCandidate'
+        next:
+          type: string
+          nullable: true
+        catalogue_notice:
+          type: string
+        as_of:
+          type: string
+          format: date-time
+      required:
+      - as_of
+      - canonical_answers
+      - catalogue_notice
+      - configured
+      - csrf_token
+      - definition_version
+      - next
+      - question
+      - questions
+      - results
+      - state
+      - visited_question_ids
+    Error:
+      type: object
+      properties:
+        code:
+          type: string
+        message:
+          type: string
+        request_id:
+          type: string
+      required:
+      - code
+      - message
+      - request_id
+    Estimate:
+      type: object
+      properties:
+        amount_minor:
+          type: integer
+        currency:
+          $ref: '#/components/schemas/CurrencyEnum'
+        method:
+          type: string
+        label:
+          type: string
+        period:
+          type: string
+        assumptions:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+      required:
+      - amount_minor
+      - assumptions
+      - currency
+      - label
+      - method
+      - period
+      - sources
+    Event:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        summary:
+          type: string
+        event_date:
+          type: string
+          format: date
+        confirmed_at:
+          type: string
+          format: date-time
+        revision_number:
+          type: integer
+        withdrawn:
+          type: boolean
+      required:
+      - confirmed_at
+      - event_date
+      - id
+      - revision_number
+      - summary
+      - title
+      - withdrawn
+    EventInput:
+      type: object
+      properties:
+        event_id:
+          type: string
+          format: uuid
+        flow_id:
+          type: string
+          format: uuid
+        name:
+          $ref: '#/components/schemas/NameEnum'
+        scenario:
+          $ref: '#/components/schemas/ScenarioEnum'
+        locale:
+          $ref: '#/components/schemas/LocaleEnum'
+        grant:
+          type: string
+          format: uuid
+        revision:
+          type: integer
+          minimum: 1
+        context:
+          type: string
+          maxLength: 44
+      required:
+      - context
+      - event_id
+      - flow_id
+      - grant
+      - locale
+      - name
+      - revision
+      - scenario
+    EventPage:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Event'
+        next:
+          type: string
+          nullable: true
+      required:
+      - next
+      - results
+    FlowEnum:
+      enum:
+      - case
+      - discovery
+      type: string
+      description: |-
+        * `case` - case
+        * `discovery` - discovery
+    FlowStateEnum:
+      enum:
+      - question
+      - complete
+      type: string
+      description: |-
+        * `question` - question
+        * `complete` - complete
+    Health:
+      type: object
+      properties:
+        status:
+          $ref: '#/components/schemas/HealthStatusEnum'
+      required:
+      - status
+    HealthStatusEnum:
+      enum:
+      - ok
+      - unavailable
+      type: string
+      description: |-
+        * `ok` - ok
+        * `unavailable` - unavailable
+    KindEnum:
+      enum:
+      - information
+      - interactive
+      type: string
+      description: |-
+        * `information` - information
+        * `interactive` - interactive
+    LocaleEnum:
+      enum:
+      - de
+      - en
+      type: string
+      description: |-
+        * `de` - de
+        * `en` - en
+    ModeEnum:
+      enum:
+      - check
+      - estimate
+      type: string
+      description: |-
+        * `check` - check
+        * `estimate` - estimate
+    NameEnum:
+      enum:
+      - scenario_open
+      - action_start
+      - result_success
+      - action_error
+      - action_cancel
+      type: string
+      description: |-
+        * `scenario_open` - scenario_open
+        * `action_start` - action_start
+        * `result_success` - result_success
+        * `action_error` - action_error
+        * `action_cancel` - action_cancel
+    NoticeDeadline:
+      type: object
+      properties:
+        date:
+          type: string
+          format: date
+          nullable: true
+        instant:
+          type: string
+          format: date-time
+          nullable: true
+        precision:
+          type: string
+        timezone:
+          type: string
+        action:
+          type: string
+        point:
+          type: string
+      required:
+      - action
+      - date
+      - instant
+      - point
+      - precision
+      - timezone
+    NoticeSource:
+      type: object
+      properties:
+        url:
+          type: string
+          format: uri
+        publisher:
+          type: string
+      required:
+      - publisher
+      - url
+    NotificationDTO:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        title:
+          type: string
+        summary:
+          type: string
+        companies:
+          type: array
+          items:
+            $ref: '#/components/schemas/CompanyContext'
+        kind:
+          type: string
+        confirmed_date:
+          type: string
+          format: date
+        created_at:
+          type: string
+          format: date-time
+        read:
+          type: boolean
+        email_state:
+          type: string
+        possible_duplicate:
+          type: boolean
+        withdrawn:
+          type: boolean
+        case_available:
+          type: boolean
+        stale:
+          type: boolean
+        changed:
+          type: boolean
+        paths:
+          type: object
+          additionalProperties:
+            type: string
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/NoticeSource'
+        deadlines:
+          type: array
+          items:
+            $ref: '#/components/schemas/NoticeDeadline'
+      required:
+      - case_available
+      - changed
+      - companies
+      - confirmed_date
+      - created_at
+      - deadlines
+      - email_state
+      - id
+      - kind
+      - paths
+      - possible_duplicate
+      - read
+      - sources
+      - stale
+      - summary
+      - title
+      - withdrawn
+    NotificationPage:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/NotificationDTO'
+        next:
+          type: string
+          nullable: true
+      required:
+      - next
+      - results
+    Option:
+      type: object
+      properties:
+        value:
+          type: string
+        label:
+          type: string
+      required:
+      - label
+      - value
+    OutcomeEnum:
+      enum:
+      - preliminary_match
+      - not_match
+      - insufficient_data
+      type: string
+      description: |-
+        * `preliminary_match` - preliminary_match
+        * `not_match` - not_match
+        * `insufficient_data` - insufficient_data
+    PatchedPreferenceInput:
+      type: object
+      properties:
+        locale:
+          $ref: '#/components/schemas/LocaleEnum'
+    PatchedReadInput:
+      type: object
+      properties:
+        read:
+          type: boolean
+    PatchedSavedInput:
+      type: object
+      properties:
+        flow:
+          $ref: '#/components/schemas/FlowEnum'
+        case_id:
+          type: string
+          format: uuid
+          nullable: true
+        definition_version:
+          type: string
+          pattern: ^(?:[a-f0-9]{64}|[a-f0-9-]{36})$
+        mode:
+          $ref: '#/components/schemas/ModeEnum'
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+    Paths:
+      type: object
+      properties:
+        de:
+          type: string
+        en:
+          type: string
+      required:
+      - de
+      - en
+    PrecisionEnum:
+      enum:
+      - date
+      - instant
+      type: string
+      description: |-
+        * `date` - date
+        * `instant` - instant
+    PreferenceDTO:
+      type: object
+      properties:
+        locale:
+          $ref: '#/components/schemas/LocaleEnum'
+        id:
+          type: string
+          format: uuid
+        email:
+          type: string
+          format: email
+        is_staff:
+          type: boolean
+        mfa_enabled:
+          type: boolean
+        csrf_token:
+          type: string
+      required:
+      - csrf_token
+      - email
+      - id
+      - is_staff
+      - locale
+      - mfa_enabled
+    Product:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        legal_entity:
+          type: string
+          nullable: true
+      required:
+      - id
+      - legal_entity
+      - name
+    Proposal:
+      type: object
+      properties:
+        question_id:
+          type: string
+        label:
+          type: string
+        value:
+          nullable: true
+        source_label:
+          type: string
+        display_value:
+          type: string
+      required:
+      - display_value
+      - label
+      - question_id
+      - source_label
+      - value
+    Question:
+      type: object
+      properties:
+        id:
+          type: string
+        answer_type:
+          $ref: '#/components/schemas/QuestionAnswerTypeEnum'
+        label:
+          type: string
+        help:
+          type: string
+        options:
+          type: array
+          items:
+            $ref: '#/components/schemas/Option'
+        minimum:
+          type: string
+          nullable: true
+        maximum:
+          type: string
+          nullable: true
+        scale:
+          type: integer
+          nullable: true
+      required:
+      - answer_type
+      - help
+      - id
+      - label
+      - maximum
+      - minimum
+      - options
+      - scale
+    QuestionAnswerTypeEnum:
+      enum:
+      - bool
+      - enum
+      - list
+      - date
+      - integer
+      - decimal
+      type: string
+      description: |-
+        * `bool` - bool
+        * `enum` - enum
+        * `list` - list
+        * `date` - date
+        * `integer` - integer
+        * `decimal` - decimal
+    Reason:
+      type: object
+      properties:
+        state:
+          $ref: '#/components/schemas/ConditionStateEnum'
+        text:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+      required:
+      - sources
+      - state
+      - text
+    RecheckDTO:
+      type: object
+      properties:
+        definition_version:
+          type: string
+        record_version:
+          type: integer
+        flow:
+          $ref: '#/components/schemas/FlowEnum'
+        case_id:
+          type: string
+          format: uuid
+          nullable: true
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+        proposals:
+          type: array
+          items:
+            type: object
+            additionalProperties:
+              nullable: true
+        paths:
+          type: object
+          additionalProperties:
+            type: string
+      required:
+      - answers
+      - case_id
+      - definition_version
+      - flow
+      - paths
+      - proposals
+      - record_version
+    RecheckInput:
+      type: object
+      properties:
+        definition_version:
+          type: string
+          maxLength: 64
+    SavedDTO:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        flow:
+          $ref: '#/components/schemas/FlowEnum'
+        case_id:
+          type: string
+          format: uuid
+          nullable: true
+        definition_version:
+          type: string
+        record_version:
+          type: integer
+        payload_version:
+          type: integer
+        status:
+          $ref: '#/components/schemas/SavedStatusEnum'
+        title:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+        historical:
+          type: object
+          additionalProperties:
+            nullable: true
+        current:
+          type: object
+          additionalProperties:
+            nullable: true
+        mode:
+          $ref: '#/components/schemas/ModeEnum'
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+      required:
+      - answers
+      - case_id
+      - created_at
+      - current
+      - definition_version
+      - flow
+      - historical
+      - id
+      - mode
+      - payload_version
+      - record_version
+      - status
+      - title
+      - updated_at
+    SavedInput:
+      type: object
+      properties:
+        flow:
+          $ref: '#/components/schemas/FlowEnum'
+        case_id:
+          type: string
+          format: uuid
+          nullable: true
+        definition_version:
+          type: string
+          pattern: ^(?:[a-f0-9]{64}|[a-f0-9-]{36})$
+        mode:
+          $ref: '#/components/schemas/ModeEnum'
+        answers:
+          type: object
+          additionalProperties:
+            nullable: true
+      required:
+      - answers
+      - definition_version
+      - flow
+      - mode
+    SavedMeta:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        flow:
+          $ref: '#/components/schemas/FlowEnum'
+        case_id:
+          type: string
+          format: uuid
+          nullable: true
+        definition_version:
+          type: string
+        record_version:
+          type: integer
+        payload_version:
+          type: integer
+        status:
+          $ref: '#/components/schemas/SavedStatusEnum'
+        title:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+      required:
+      - case_id
+      - created_at
+      - definition_version
+      - flow
+      - id
+      - payload_version
+      - record_version
+      - status
+      - title
+      - updated_at
+    SavedPage:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/SavedMeta'
+        next:
+          type: string
+          nullable: true
+      required:
+      - next
+      - results
+    SavedStatusEnum:
+      enum:
+      - draft
+      - completed
+      type: string
+      description: |-
+        * `draft` - draft
+        * `completed` - completed
+    ScenarioEnum:
+      enum:
+      - case-check
+      - case-discovery
+      type: string
+      description: |-
+        * `case-check` - case-check
+        * `case-discovery` - case-discovery
+    SelectionStateEnum:
+      enum:
+      - criteria_match
+      - needs_clarification
+      type: string
+      description: |-
+        * `criteria_match` - criteria_match
+        * `needs_clarification` - needs_clarification
+    SignalDTO:
+      type: object
+      properties:
+        accepted:
+          type: boolean
+      required:
+      - accepted
+    SignalInput:
+      type: object
+      properties:
+        url:
+          type: string
+          format: uri
+          maxLength: 2000
+        description:
+          type: string
+          maxLength: 2000
+      required:
+      - description
+      - url
+    Source:
+      type: object
+      properties:
+        url:
+          type: string
+          format: uri
+        publisher:
+          type: string
+        access:
+          type: string
+        read_at:
+          type: string
+          format: date-time
+          nullable: true
+        page_date:
+          type: string
+          format: date
+          nullable: true
+        event_date:
+          type: string
+          format: date
+          nullable: true
+      required:
+      - access
+      - event_date
+      - page_date
+      - publisher
+      - read_at
+      - url
+    SourceFreshnessEnum:
+      enum:
+      - fresh
+      - stale
+      - unknown
+      type: string
+      description: |-
+        * `fresh` - fresh
+        * `stale` - stale
+        * `unknown` - unknown
+    UnsubscribeDTO:
+      type: object
+      properties:
+        confirmed:
+          type: boolean
+        targets:
+          type: array
+          items:
+            $ref: '#/components/schemas/UnsubscribeTarget'
+      required:
+      - confirmed
+      - targets
+    UnsubscribeInput:
+      type: object
+      properties:
+        token:
+          type: string
+          maxLength: 8192
+        confirm:
+          type: boolean
+          default: false
+      required:
+      - token
+    UnsubscribeTarget:
+      type: object
+      properties:
+        company:
+          type: string
+        events:
+          type: boolean
+        reminders:
+          type: boolean
+      required:
+      - company
+      - events
+      - reminders
+    WatchDTO:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        company:
+          $ref: '#/components/schemas/CompanyContext'
+        events:
+          type: boolean
+        reminders:
+          type: boolean
+        consent_version:
+          type: integer
+        updated_at:
+          type: string
+          format: date-time
+      required:
+      - company
+      - consent_version
+      - events
+      - id
+      - reminders
+      - updated_at
+    WatchInput:
+      type: object
+      properties:
+        events:
+          type: boolean
+        reminders:
+          type: boolean
+    WatchPage:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/WatchDTO'
+        next:
+          type: string
+          nullable: true
+      required:
+      - next
+      - results
+  securitySchemes:
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: sessionid

@@ -1,0 +1,51 @@
+{% extends "admin/base_site.html" %}
+{% block extrastyle %}{{ block.super }}
+<style>
+  .translations { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+  .translations section { min-width:0; }
+  .editorial-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+  .review-section { border-top:1px solid var(--hairline-color); padding-block:20px; }
+  form { margin-block:20px; }
+  @media(max-width:700px) { .translations { grid-template-columns:1fr; } }
+</style>{% endblock %}
+{% block content %}
+<p><a href="{{ draft_url }}">Edit and save the draft</a> · Preview never publishes or sends email.</p>
+{% if case.withdrawn_at %}<p class="errornote">Withdrawn {{ case.withdrawn_at }}. History is preserved.</p>{% endif %}
+{% if case.current_revision %}<p>Current version: {{ case.current_revision.number }} · Reviewed {{ case.current_revision.reviewed_at }} · Review due {{ case.current_revision.review_due_at }}</p>{% endif %}
+{% if current_stale %}<p class="errornote">Current publication is overdue for review. Re-check the evidence before confirming a new event.</p>{% endif %}
+{% if not draft %}<p>No draft. Create and save it before review.</p>{% else %}
+{% if validation_errors %}<div class="errornote"><h2>Publication blocked</h2><ul>{% for error in validation_errors %}<li>{{ error }}</li>{% endfor %}</ul></div>{% endif %}
+<div class="translations">
+  <section lang="de"><h2>Deutsch · draft</h2>{% for field in fields %}<h3>{{ field.name }}</h3><p class="editorial-text">{{ field.de }}</p>{% endfor %}</section>
+  <section lang="en"><h2>English · draft</h2>{% for field in fields %}<h3>{{ field.name }}</h3><p class="editorial-text">{{ field.en }}</p>{% endfor %}</section>
+</div>
+{% if check_nodes %}<section class="review-section"><h2>Check definition · bilingual preview</h2>
+{% for node in check_nodes %}<article><h3>{{ node.id }} · {{ node.type }} {{ node.answer_type }}</h3>
+<div class="translations"><section lang="de"><p class="editorial-text">{{ node.label.de }}{{ node.explanation.de }}</p><p>{{ node.help.de }}</p>{% for option in node.options %}<p>{{ option.value }} · {{ option.label.de }}</p>{% endfor %}</section>
+<section lang="en"><p class="editorial-text">{{ node.label.en }}{{ node.explanation.en }}</p><p>{{ node.help.en }}</p>{% for option in node.options %}<p>{{ option.value }} · {{ option.label.en }}</p>{% endfor %}</section></div>
+{% if node.condition %}<pre>{{ node.condition }}</pre>{% endif %}
+{% if node.min != None %}<p>Bounds: {{ node.min }} – {{ node.max }} · decimal scale: {{ node.scale }}</p>{% endif %}
+<p>Next: {{ node.next }} · true: {{ node.on_true }} · false: {{ node.on_false }} · unknown: {{ node.on_unknown }} · outcome: {{ node.outcome }} · method supported: {{ node.supported }} · sources: {{ node.source_indexes }}</p></article>{% endfor %}
+<h3>Optional calculation · version, period, assumptions and evidence</h3><pre>{{ check_method }}</pre></section>{% endif %}
+<section class="review-section"><h2>Discovery profile · scope, explained criteria, evidence and transfer mappings</h2><pre>{{ discovery_profile }}</pre><p>An empty profile does not opt this case into discovery. Selecting a brand never confirms a contract.</p></section>
+<section class="review-section"><h2>Draft sources · access and actual reading date</h2>
+<ul>{% for source in sources %}<li><strong>{{ source.publisher }}</strong> · {{ source.access }} · Read {{ source.read_at|default:"not recorded" }}<br>
+{% if source.safe_url %}<a href="{{ source.safe_url }}" target="_blank" rel="noopener noreferrer">{{ source.safe_url }}</a>{% else %}Invalid source URL{% endif %}
+<p class="editorial-text">{{ source.evidence_note }}</p></li>{% empty %}<li>No source entries.</li>{% endfor %}</ul></section>
+<section class="review-section"><h2>Text/status diff against the current publication</h2><pre>{{ diff|default:"No text/status changes." }}</pre></section>
+<section class="review-section"><h2>Draft evidence, actions, review date and catalogue links</h2><pre>{{ structure }}</pre>
+<h3>Published evidence for comparison</h3><pre>{{ sources_before }}</pre>
+<h3>Published actions and deadlines for comparison</h3><ul>{% for action in actions_before %}<li>{{ action.label_de }} / {{ action.label_en }} · {{ action.availability }} · {{ action.official_url }}<ul>{% for deadline in action.deadlines.all %}<li>{{ deadline.precision }} · {{ deadline.date|default_if_none:"" }}{{ deadline.instant|default_if_none:"" }} · {{ deadline.timezone }} · {{ deadline.confirmation }}</li>{% endfor %}</ul></li>{% empty %}<li>None.</li>{% endfor %}</ul>
+</section>
+{% if can_publish %}<section class="review-section"><h2>Publish this reviewed draft</h2><p>Creates an immutable version. This does not confirm a new event.</p>
+<form method="post" action="{% url 'admin:cases_case_confirm' case.pk 'publish' %}">{% csrf_token %}{{ publish_form.as_p }}<input type="submit" value="Confirm publication"></form></section>{% endif %}
+{% endif %}
+{% if can_publish and case.current_revision and not case.withdrawn_at %}
+<section class="review-section"><h2>Confirm a separate event</h2><p>The current revision is required. Event history is recorded; inbox and email delivery arrive in S06.</p>
+<form method="post" action="{% url 'admin:cases_case_confirm' case.pk 'event' %}">{% csrf_token %}{{ event_form.as_p }}<input type="submit" value="Confirm event"></form></section>
+<section class="review-section"><h2>Withdraw</h2><p>Removes the current case from public reads without deleting history.</p>
+<form method="post" action="{% url 'admin:cases_case_confirm' case.pk 'withdraw' %}">{% csrf_token %}{{ withdraw_form.as_p }}<input type="submit" value="Confirm withdrawal"></form></section>
+{% endif %}
+<section class="review-section"><h2>Editorial history</h2><ul>{% for item in history %}<li>{{ item.created_at }} · {{ item.kind }} · {{ item.actor }} · {{ item.revision }} · {{ item.reason }}</li>{% empty %}<li>No confirmed actions.</li>{% endfor %}</ul></section>
+{% endblock %}

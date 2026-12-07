@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "reviewed_sources_at": "2026-10-30T12:38:21Z",
+  "categories": [
+    {
+      "id": "308be609-3fdb-56e2-a806-2b91869ce9d2",
+      "slug": "digital",
+      "name_de": "Digitale Abonnements",
+      "name_en": "Digital subscriptions"
+    },
+    {
+      "id": "2fa23996-52d9-5a6f-9f8e-3a38e8ab9951",
+      "slug": "telecom",
+      "name_de": "Internet und Telefon",
+      "name_en": "Internet and telephone"
+    },
+    {
+      "id": "a168c915-3220-5786-a5b6-1f3b446eb03f",
+      "slug": "finance",
+      "name_de": "Banken und Bausparen",
+      "name_en": "Banking and building savings"
+    },
+    {
+      "id": "cdc69d34-3a2c-5ee1-8bc1-c60febfc61a7",
+      "slug": "heat",
+      "name_de": "Fernwärme",
+      "name_en": "District heating"
+    }
+  ],
+  "companies": [
+    {
+      "id": "76bbfc03-2169-5d54-9afb-2910739b94dd",
+      "name": "Amazon",
+      "slug_de": "amazon",
+      "slug_en": "amazon",
+      "category_id": "308be609-3fdb-56e2-a806-2b91869ce9d2",
+      "description_de": "Redaktionelle Informationen zu veröffentlichten Verbraucherfällen bei Amazon. Die Nennung bestätigt keinen eigenen Vertrag.",
+      "description_en": "Editorial information about published consumer cases involving Amazon. A listing does not confirm your own contract."
+    },
+    {
+      "id": "4ae21f2f-eacd-5f48-ba19-ab652457f599",
+      "name": "Vodafone",
+      "slug_de": "vodafone",
+      "slug_en": "vodafone",
+      "category_id": "2fa23996-52d9-5a6f-9f8e-3a38e8ab9951",
+      "description_de": "Redaktionelle Informationen zu veröffentlichten Verbraucherfällen bei Vodafone. Die Nennung bestätigt keinen eigenen Vertrag.",
+      "description_en": "Editorial information about published consumer cases involving Vodafone. A listing does not confirm your own contract."
+    },
+    {
+      "id": "4d5c25b2-a2d4-59a3-93d7-dba4e2d7d25f",
+      "name": "BHW",
+      "slug_de": "bhw",
+      "slug_en": "bhw",
+      "category_id": "a168c915-3220-5786-a5b6-1f3b446eb03f",
+      "description_de": "Redaktionelle Informationen zu veröffentlichten Verbraucherfällen bei BHW. Die Nennung bestätigt keinen eigenen Vertrag.",
+      "description_en": "Editorial information about published consumer cases involving BHW. A listing does not confirm your own contract."
+    },
+    {
+      "id": "9d33d4e4-3c15-57a3-95ab-ba3e860038e4",
+      "name": "E.ON",
+      "slug_de": "eon",
+      "slug_en": "eon",
+      "category_id": "cdc69d34-3a2c-5ee1-8bc1-c60febfc61a7",
+      "description_de": "Redaktionelle Informationen zu veröffentlichten Verbraucherfällen bei E.ON. Die Nennung bestätigt keinen eigenen Vertrag.",
+      "description_en": "Editorial information about published consumer cases involving E.ON. A listing does not confirm your own contract."
+    },
+    {
+      "id": "45d3d010-be83-5c85-a52b-0241f2052aaa",
+      "name": "Commerzbank",
+      "slug_de": "commerzbank",
+      "slug_en": "commerzbank",
+      "category_id": "a168c915-3220-5786-a5b6-1f3b446eb03f",
+      "description_de": "Redaktionelle Informationen zu veröffentlichten Verbraucherfällen bei Commerzbank. Die Nennung bestätigt keinen eigenen Vertrag.",
+      "description_en": "Editorial information about published consumer cases involving Commerzbank. A listing does not confirm your own contract."
+    }
+  ],
+  "discovery": {
+    "schema_version": 1,
+    "start": "services",
+    "services": [
+      {
+        "id": "308be609-3fdb-56e2-a806-2b91869ce9d2",
+        "label": {
+          "de": "Digitale Abonnements",
+          "en": "Digital subscriptions"
+        }
+      },
+      {
+        "id": "2fa23996-52d9-5a6f-9f8e-3a38e8ab9951",
+        "label": {
+          "de": "Internet und Telefon",
+          "en": "Internet and telephone"
+        }
+      },
+      {
+        "id": "a168c915-3220-5786-a5b6-1f3b446eb03f",
+        "label": {
+          "de": "Banken und Bausparen",
+          "en": "Banking and building savings"
+        }
+      },
+      {
+        "id": "cdc69d34-3a2c-5ee1-8bc1-c60febfc61a7",
+        "label": {
+          "de": "Fernwärme",
+          "en": "District heating"
+        }
+      }
+    ],
+    "nodes": [
+      {
+        "id": "services",
+        "type": "question",
+        "answer_type": "services",
+        "label": {
+          "de": "Welche Dienste möchten Sie erkunden?",
+          "en": "Which services would you like to explore?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "companies"
+      },
+      {
+        "id": "companies",
+        "type": "question",
+        "answer_type": "companies",
+        "label": {
+          "de": "Zu welchen Unternehmen suchen Sie Informationen?",
+          "en": "Which companies would you like information about?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "gate_amazon"
+      },
+      {
+        "id": "gate_amazon",
+        "type": "condition",
+        "condition": {
+          "op": "contains",
+          "question": "companies",
+          "value": "76bbfc03-2169-5d54-9afb-2910739b94dd"
+        },
+        "explanation": {
+          "de": "Nur den gewählten Unternehmenskontext abfragen.",
+          "en": "Ask only about the selected company context."
+        },
+        "on_true": "used_amazon",
+        "on_false": "gate_vodafone",
+        "on_unknown": "used_amazon"
+      },
+      {
+        "id": "used_amazon",
+        "type": "question",
+        "answer_type": "bool",
+        "label": {
+          "de": "Haben oder hatten Sie privat einen Vertrag mit Amazon?",
+          "en": "Do you have, or did you have, a personal contract with Amazon?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "gate_vodafone",
+        "semantic": {
+          "key": "consumer_contract_amazon",
+          "version": 1,
+          "scope": {
+            "company_ids": [
+              "76bbfc03-2169-5d54-9afb-2910739b94dd"
+            ],
+            "product_ids": [],
+            "legal_entity_ids": []
+          }
+        }
+      },
+      {
+        "id": "gate_vodafone",
+        "type": "condition",
+        "condition": {
+          "op": "contains",
+          "question": "companies",
+          "value": "4ae21f2f-eacd-5f48-ba19-ab652457f599"
+        },
+        "explanation": {
+          "de": "Nur den gewählten Unternehmenskontext abfragen.",
+          "en": "Ask only about the selected company context."
+        },
+        "on_true": "used_vodafone",
+        "on_false": "gate_bhw",
+        "on_unknown": "used_vodafone"
+      },
+      {
+        "id": "used_vodafone",
+        "type": "question",
+        "answer_type": "bool",
+        "label": {
+          "de": "Haben oder hatten Sie privat einen Vertrag mit Vodafone?",
+          "en": "Do you have, or did you have, a personal contract with Vodafone?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "gate_bhw",
+        "semantic": {
+          "key": "consumer_contract_vodafone",
+          "version": 1,
+          "scope": {
+            "company_ids": [
+              "4ae21f2f-eacd-5f48-ba19-ab652457f599"
+            ],
+            "product_ids": [],
+            "legal_entity_ids": []
+          }
+        }
+      },
+      {
+        "id": "gate_bhw",
+        "type": "condition",
+        "condition": {
+          "op": "contains",
+          "question": "companies",
+          "value": "4d5c25b2-a2d4-59a3-93d7-dba4e2d7d25f"
+        },
+        "explanation": {
+          "de": "Nur den gewählten Unternehmenskontext abfragen.",
+          "en": "Ask only about the selected company context."
+        },
+        "on_true": "used_bhw",
+        "on_false": "gate_eon",
+        "on_unknown": "used_bhw"
+      },
+      {
+        "id": "used_bhw",
+        "type": "question",
+        "answer_type": "bool",
+        "label": {
+          "de": "Haben oder hatten Sie privat einen Vertrag mit BHW?",
+          "en": "Do you have, or did you have, a personal contract with BHW?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "gate_eon",
+        "semantic": {
+          "key": "consumer_contract_bhw",
+          "version": 1,
+          "scope": {
+            "company_ids": [
+              "4d5c25b2-a2d4-59a3-93d7-dba4e2d7d25f"
+            ],
+            "product_ids": [],
+            "legal_entity_ids": []
+          }
+        }
+      },
+      {
+        "id": "gate_eon",
+        "type": "condition",
+        "condition": {
+          "op": "contains",
+          "question": "companies",
+          "value": "9d33d4e4-3c15-57a3-95ab-ba3e860038e4"
+        },
+        "explanation": {
+          "de": "Nur den gewählten Unternehmenskontext abfragen.",
+          "en": "Ask only about the selected company context."
+        },
+        "on_true": "used_eon",
+        "on_false": "gate_commerzbank",
+        "on_unknown": "used_eon"
+      },
+      {
+        "id": "used_eon",
+        "type": "question",
+        "answer_type": "bool",
+        "label": {
+          "de": "Haben oder hatten Sie privat einen Vertrag mit E.ON?",
+          "en": "Do you have, or did you have, a personal contract with E.ON?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "gate_commerzbank",
+        "semantic": {
+          "key": "consumer_contract_eon",
+          "version": 1,
+          "scope": {
+            "company_ids": [
+              "9d33d4e4-3c15-57a3-95ab-ba3e860038e4"
+            ],
+            "product_ids": [],
+            "legal_entity_ids": []
+          }
+        }
+      },
+      {
+        "id": "gate_commerzbank",
+        "type": "condition",
+        "condition": {
+          "op": "contains",
+          "question": "companies",
+          "value": "45d3d010-be83-5c85-a52b-0241f2052aaa"
+        },
+        "explanation": {
+          "de": "Nur den gewählten Unternehmenskontext abfragen.",
+          "en": "Ask only about the selected company context."
+        },
+        "on_true": "used_commerzbank",
+        "on_false": "done",
+        "on_unknown": "used_commerzbank"
+      },
+      {
+        "id": "used_commerzbank",
+        "type": "question",
+        "answer_type": "bool",
+        "label": {
+          "de": "Haben oder hatten Sie privat einen Vertrag mit Commerzbank?",
+          "en": "Do you have, or did you have, a personal contract with Commerzbank?"
+        },
+        "help": {
+          "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+          "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+        },
+        "next": "done",
+        "semantic": {
+          "key": "consumer_contract_commerzbank",
+          "version": 1,
+          "scope": {
+            "company_ids": [
+              "45d3d010-be83-5c85-a52b-0241f2052aaa"
+            ],
+            "product_ids": [],
+            "legal_entity_ids": []
+          }
+        }
+      },
+      {
+        "id": "done",
+        "type": "candidates"
+      }
+    ],
+    "tests": [
+      {
+        "answers": {
+          "services": [
+            "308be609-3fdb-56e2-a806-2b91869ce9d2",
+            "2fa23996-52d9-5a6f-9f8e-3a38e8ab9951",
+            "a168c915-3220-5786-a5b6-1f3b446eb03f",
+            "cdc69d34-3a2c-5ee1-8bc1-c60febfc61a7"
+          ],
+          "companies": [
+            "76bbfc03-2169-5d54-9afb-2910739b94dd",
+            "4ae21f2f-eacd-5f48-ba19-ab652457f599",
+            "4d5c25b2-a2d4-59a3-93d7-dba4e2d7d25f",
+            "9d33d4e4-3c15-57a3-95ab-ba3e860038e4",
+            "45d3d010-be83-5c85-a52b-0241f2052aaa"
+          ],
+          "used_amazon": true,
+          "used_vodafone": true,
+          "used_bhw": true,
+          "used_eon": true,
+          "used_commerzbank": true
+        },
+        "visited_question_ids": [
+          "services",
+          "companies",
+          "used_amazon",
+          "used_vodafone",
+          "used_bhw",
+          "used_eon",
+          "used_commerzbank"
+        ]
+      },
+      {
+        "answers": {
+          "services": [],
+          "companies": []
+        },
+        "visited_question_ids": [
+          "services"
+        ]
+      },
+      {
+        "answers": {
+          "services": null,
+          "companies": null,
+          "used_amazon": null,
+          "used_vodafone": null,
+          "used_bhw": null,
+          "used_eon": null,
+          "used_commerzbank": null
+        },
+        "visited_question_ids": [
+          "services",
+          "companies",
+          "used_amazon",
+          "used_vodafone",
+          "used_bhw",
+          "used_eon",
+          "used_commerzbank"
+        ]
+      },
+      {
+        "answers": {
+          "services": null,
+          "companies": [
+            "76bbfc03-2169-5d54-9afb-2910739b94dd"
+          ],
+          "used_amazon": true
+        },
+        "visited_question_ids": [
+          "services",
+          "companies",
+          "used_amazon"
+        ]
+      },
+      {
+        "answers": {
+          "services": null,
+          "companies": [
+            "4ae21f2f-eacd-5f48-ba19-ab652457f599"
+          ],
+          "used_vodafone": true
+        },
+        "visited_question_ids": [
+          "services",
+          "companies",
+          "used_vodafone"
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "801c2103-e8d9-5672-809a-6ade1fb42cfe",
+      "company_id": "76bbfc03-2169-5d54-9afb-2910739b94dd",
+      "slug_de": "amazon-prime-preiserhoehung-2022",
+      "slug_en": "amazon-prime-price-increase-2022",
+      "content": {
+        "title_de": "Amazon Prime: Preiserhöhung 2022",
+        "title_en": "Amazon Prime: 2022 price increase",
+        "summary_de": "Die Verbraucherzentrale NRW verfolgt Rückzahlungen wegen der Prime-Preiserhöhung 2022. Das BGH-Urteil zur Klausel ersetzt keine individuelle Auszahlung.",
+        "summary_en": "The NRW consumer organisation seeks refunds over the 2022 Prime increase. The clause judgment does not itself provide an individual payout.",
+        "conditions_de": "Ausgangspunkt sind bestehende Mitgliedschaften im September 2022 mit späteren erhöhten Zahlungen. Die FAQ nennt weitere Eingrenzungen.",
+        "conditions_en": "The starting point is membership existing in September 2022 followed by increased payments. The FAQ gives further limitations.",
+        "limitations_de": "Anmeldeschluss und heutige Registerverfügbarkeit sind nicht bestätigt. Vertragsänderungen und Vereinbarungen benötigen gesonderte Prüfung. Der Rechner unterstützt nur belegte Standard-Monatszahlungen; Jahres-, Student- und Mischmodelle bleiben ohne Betrag. Das BGH-Klauselurteil betraf nicht die Studentenklausel.",
+        "limitations_en": "The registration deadline and current register availability are unconfirmed. Contract changes and agreements need separate review. Arithmetic supports only documented standard monthly payments; annual, Student and mixed plans receive no amount. The BGH clause judgment did not cover the Student clause.",
+        "next_step_de": "Lesen Sie zuerst die aktuellen Hinweise der Verbraucherzentrale. Prüfen Sie dort und im amtlichen Register, ob eine Anmeldung aktuell möglich ist.",
+        "next_step_en": "Read the consumer organisation’s current guidance first. Check there and in the official register whether registration is currently possible.",
+        "kind": "interactive",
+        "confirmation": "confirmed",
+        "process_status": "ongoing",
+        "indexing_approved": false
+      },
+      "sources": [
+        {
+          "publisher": "Verbraucherzentrale",
+          "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/preiserhoehung-fuer-primemitgliedschaften-sammelklage-gegen-amazon-102655",
+          "access": "read",
+          "read_at": "2026-10-30T12:38:21Z",
+          "page_date": "2026-10-02",
+          "event_date": "2026-10-01",
+          "evidence_note": "Clause judgment III ZR 205/25 and standard monthly prices read; distinct collective refund proceedings."
+        },
+        {
+          "publisher": "Verbraucherzentrale",
+          "url": "https://www.verbraucherzentrale.de/alle-fragen-zur-klage-gegen-amazon-116265",
+          "access": "read",
+          "read_at": "2026-10-30T12:38:21Z",
+          "page_date": "2026-10-20",
+          "event_date": null,
+          "evidence_note": "Membership scope and exclusions read; present-day registration window not independently confirmed."
+        }
+      ],
+      "actions": [
+        {
+          "label_de": "Aktuellen Stand bei der klagenden Verbraucherorganisation prüfen",
+          "label_en": "Check the current status with the consumer organisation bringing the case",
+          "official_url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/preiserhoehung-fuer-primemitgliedschaften-sammelklage-gegen-amazon-102655",
+          "availability": "unknown",
+          "deadlines": []
+        }
+      ],
+      "check_definition": {
+        "schema_version": 1,
+        "start": "member",
+        "nodes": [
+          {
+            "id": "member",
+            "type": "question",
+            "answer_type": "bool",
+            "label": {
+              "de": "Bestand Ihre Prime-Mitgliedschaft bereits im September 2022?",
+              "en": "Did your Prime membership already exist in September 2022?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "rule_member"
+          },
+          {
+            "id": "rule_member",
+            "type": "condition",
+            "condition": {
+              "op": "eq",
+              "question": "member",
+              "value": true
+            },
+            "explanation": {
+              "de": "Abgleich dieser Angabe mit der veröffentlichten Eingrenzung. Keine rechtliche Einzelfallbewertung.",
+              "en": "Comparison with the published factual scope. No individual legal assessment."
+            },
+            "source_indexes": [
+              1
+            ],
+            "on_true": "paid",
+            "on_false": "no",
+            "on_unknown": "unknown"
+          },
+          {
+            "id": "paid",
+            "type": "question",
+            "answer_type": "bool",
+            "label": {
+              "de": "Haben Sie danach mindestens einen erhöhten Beitrag tatsächlich gezahlt?",
+              "en": "Did you actually pay an increased fee at least once afterwards?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "rule_paid"
+          },
+          {
+            "id": "rule_paid",
+            "type": "condition",
+            "condition": {
+              "op": "eq",
+              "question": "paid",
+              "value": true
+            },
+            "explanation": {
+              "de": "Abgleich dieser Angabe mit der veröffentlichten Eingrenzung. Keine rechtliche Einzelfallbewertung.",
+              "en": "Comparison with the published factual scope. No individual legal assessment."
+            },
+            "source_indexes": [
+              1
+            ],
+            "on_true": "germany",
+            "on_false": "no",
+            "on_unknown": "unknown"
+          },
+          {
+            "id": "germany",
+            "type": "question",
+            "answer_type": "bool",
+            "label": {
+              "de": "Wohnen Sie in Deutschland?",
+              "en": "Do you live in Germany?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "rule_germany"
+          },
+          {
+            "id": "rule_germany",
+            "type": "condition",
+            "condition": {
+              "op": "eq",
+              "question": "germany",
+              "value": true
+            },
+            "explanation": {
+              "de": "Abgleich dieser Angabe mit der veröffentlichten Eingrenzung. Keine rechtliche Einzelfallbewertung.",
+              "en": "Comparison with the published factual scope. No individual legal assessment."
+            },
+            "source_indexes": [
+              1
+            ],
+            "on_true": "settlement",
+            "on_false": "no",
+            "on_unknown": "unknown"
+          },
+          {
+            "id": "settlement",
+            "type": "question",
+            "answer_type": "bool",
+            "label": {
+              "de": "Gab es bereits eine individuelle Einigung über diese Erhöhung?",
+              "en": "Has there already been an individual settlement about this increase?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "rule_settlement"
+          },
+          {
+            "id": "rule_settlement",
+            "type": "condition",
+            "condition": {
+              "op": "eq",
+              "question": "settlement",
+              "value": false
+            },
+            "explanation": {
+              "de": "Abgleich dieser Angabe mit der veröffentlichten Eingrenzung. Keine rechtliche Einzelfallbewertung.",
+              "en": "Comparison with the published factual scope. No individual legal assessment."
+            },
+            "source_indexes": [
+              1
+            ],
+            "on_true": "changed",
+            "on_false": "unknown",
+            "on_unknown": "unknown"
+          },
+          {
+            "id": "changed",
+            "type": "question",
+            "answer_type": "bool",
+            "label": {
+              "de": "Gab es seitdem einen neuen Vertrag oder eine geänderte Preisvereinbarung?",
+              "en": "Has there since been a new contract or changed price agreement?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "rule_changed"
+          },
+          {
+            "id": "rule_changed",
+            "type": "condition",
+            "condition": {
+              "op": "eq",
+              "question": "changed",
+              "value": false
+            },
+            "explanation": {
+              "de": "Abgleich dieser Angabe mit der veröffentlichten Eingrenzung. Keine rechtliche Einzelfallbewertung.",
+              "en": "Comparison with the published factual scope. No individual legal assessment."
+            },
+            "source_indexes": [
+              1
+            ],
+            "on_true": "match",
+            "on_false": "unknown",
+            "on_unknown": "unknown"
+          },
+          {
+            "id": "match",
+            "type": "result",
+            "outcome": "preliminary_match",
+            "source_indexes": [
+              0,
+              1
+            ],
+            "explanation": {
+              "de": "Ihre Angaben passen vorläufig zur hier abgefragten Gruppe. Das bestätigt weder einen Anspruch noch eine aktuell mögliche Anmeldung.",
+              "en": "Your answers provisionally match this limited group. This establishes neither a legal entitlement nor current registration availability."
+            }
+          },
+          {
+            "id": "no",
+            "type": "result",
+            "outcome": "not_match",
+            "source_indexes": [
+              0,
+              1
+            ],
+            "explanation": {
+              "de": "Mindestens eine abgefragte Gruppenbedingung passt nicht. Andere Rechte werden damit nicht ausgeschlossen.",
+              "en": "At least one of the group criteria does not match. This does not rule out other rights."
+            }
+          },
+          {
+            "id": "unknown",
+            "type": "result",
+            "outcome": "insufficient_data",
+            "source_indexes": [
+              0,
+              1
+            ],
+            "explanation": {
+              "de": "Eine Einordnung mit diesen einfachen Bedingungen ist nicht möglich. Nutzen Sie die Originalquelle oder qualifizierte Beratung.",
+              "en": "These simple criteria cannot classify the situation. Use the original source or qualified advice."
+            }
+          },
+          {
+            "id": "standard_monthly",
+            "type": "question",
+            "answer_type": "bool",
+            "label": {
+              "de": "Belegen Ihre Zahlungen durchgehend den Standard-Monatstarif 7,99 → 8,99 EUR ohne Wechsel?",
+              "en": "Do your records show the standard monthly rate 7.99 → 8.99 EUR throughout, without a change?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "monthly_rule"
+          },
+          {
+            "id": "monthly_rule",
+            "type": "condition",
+            "condition": {
+              "op": "eq",
+              "question": "standard_monthly",
+              "value": true
+            },
+            "explanation": {
+              "de": "Abgleich dieser Angabe mit der veröffentlichten Eingrenzung. Keine rechtliche Einzelfallbewertung.",
+              "en": "Comparison with the published factual scope. No individual legal assessment."
+            },
+            "source_indexes": [
+              0
+            ],
+            "on_true": "old_price",
+            "on_false": "unsupported",
+            "on_unknown": "unsupported"
+          },
+          {
+            "id": "old_price",
+            "type": "question",
+            "answer_type": "decimal",
+            "label": {
+              "de": "Bestätigen Sie den vorherigen Monatsbetrag in EUR.",
+              "en": "Confirm the previous monthly amount in EUR."
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "new_price",
+            "min": "7.99",
+            "max": "7.99",
+            "scale": 2
+          },
+          {
+            "id": "new_price",
+            "type": "question",
+            "answer_type": "decimal",
+            "label": {
+              "de": "Bestätigen Sie den erhöhten Monatsbetrag in EUR.",
+              "en": "Confirm the increased monthly amount in EUR."
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "count",
+            "min": "8.99",
+            "max": "8.99",
+            "scale": 2
+          },
+          {
+            "id": "count",
+            "type": "question",
+            "answer_type": "integer",
+            "label": {
+              "de": "Wie viele vollständige Monate haben Sie diesen erhöhten Betrag tatsächlich gezahlt?",
+              "en": "For how many complete months did you actually pay this increased amount?"
+            },
+            "help": {
+              "de": "Antworten Sie nur nach Ihren Unterlagen; bei Unsicherheit wählen Sie „Weiß ich nicht“. Keine Dokumente hochladen.",
+              "en": "Answer from your records; choose “I do not know” if unsure. Do not upload documents."
+            },
+            "next": "calculated",
+            "min": 1,
+            "max": 50
+          },
+          {
+            "id": "calculated",
+            "type": "estimate",
+            "supported": true,
+            "source_indexes": [
+              0
+            ],
+            "explanation": {
+              "de": "Reine Preisdifferenz mal bestätigte Monate. Keine Aussage zu Durchsetzbarkeit, Zinsen oder Verjährung.",
+              "en": "Price difference multiplied by confirmed months only. No assessment of enforceability, interest or limitation."
+            }
+          },
+          {
+            "id": "unsupported",
+            "type": "estimate",
+            "supported": false,
+            "source_indexes": [
+              0
+            ],
+            "explanation": {
+              "de": "Für andere oder unklare Tarife wird kein Betrag berechnet.",
+              "en": "No amount is calculated for other or unclear plans."
+            }
+          }
+        ],
+        "tests": [
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": false,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "not_match",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": null,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": false,
+              "germany": true,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "not_match",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": null,
+              "germany": true,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": false,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "not_match",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": null,
+              "settlement": false,
+              "changed": false
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": true,
+              "changed": false
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": null,
+              "changed": false
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": true
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "check",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": null
+            },
+            "outcome": "insufficient_data",
+            "estimate_minor": null
+          },
+          {
+            "mode": "estimate",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false,
+              "standard_monthly": true,
+              "old_price": "7.99",
+              "new_price": "8.99",
+              "count": 3
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": 300
+          },
+          {
+            "mode": "estimate",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false,
+              "standard_monthly": false,
+              "old_price": "7.99",
+              "new_price": "8.99",
+              "count": 3
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": null
+          },
+          {
+            "mode": "estimate",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false,
+              "standard_monthly": null,
+              "old_price": "7.99",
+              "new_price": "8.99",
+              "count": 3
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": null
+          },
+          {
+            "mode": "estimate",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false,
+              "standard_monthly": true,
+              "old_price": "7.99",
+              "new_price": "8.99",
+              "count": 1
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": 100
+          },
+          {
+            "mode": "estimate",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false,
+              "standard_monthly": true,
+              "old_price": "7.99",
+              "new_price": "8.99",
+              "count": 50
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": 5000
+          },
+          {
+            "mode": "estimate",
+            "answers": {
+              "member": true,
+              "paid": true,
+              "germany": true,
+              "settlement": false,
+              "changed": false,
+              "standard_monthly": true,
+              "old_price": "7.99",
+              "new_price": "8.99",
+              "count": null
+            },
+            "outcome": "preliminary_match",
+            "estimate_minor": null
+          }
+        ],
+        "estimate": {
+          "start": "standard_monthly",
+          "method": "price_difference_v1",
+          "inputs": {
+            "old_price": "old_price",
+            "new_price": "new_price",
+            "count": "count"
+          },
+          "label": {
+            "de": "Arithmetik für unveränderte Standard-Monatszahlungen",
+            "en": "Arithmetic for unchanged standard monthly payments"
+          },
+          "period": {
+            "de": "Nur belegte vollständige erhöhte Monatszahlungen ab September 2022 bis zum geprüften Stand 30.10.2026; höchstens 50.",
+            "en": "Only documented complete increased monthly payments from September 2022 to the reviewed date, 30 October 2026; at most 50."
+          },
+          "assumptions": {
+            "de": "8,99 − 7,99 EUR je angegebenem Monat. Keine Jahres- oder Studententarife, Teilmonate, Tarifwechsel, Zinsen oder rechtliche Prüfung.",
+            "en": "8.99 − 7.99 EUR per stated month. Excludes annual or Student plans, partial months, plan changes, interest and legal assessment."
+          },
+          "source_indexes": [
+            0
+          ]
+        }
+      },
+      "discovery_profile": {
+        "schema_version": 1,
+        "service_ids": [
+          "308be609-3fdb-56e2-a806-2b91869ce9d2"
+        ],
+        "company_ids": [
+          "76bbfc03-2169-5d54-9afb-2910739b94dd"
+        ],
+        "product_ids": [],
+        "legal_entity_ids": [],
+        "questions": {
+          "used_amazon": 1
+        },
+        "criteria": [
+          {
+            "condition": {
+              "op": "eq",
+              "question": "used_amazon",
+              "value": true
+            },
+            "explanation": {
+              "de": "Ein Unternehmensbezug ist nur eine grobe Vorauswahl, keine Bestätigung der veröffentlichten Fallbedingungen.",
+              "en": "A company connection is only a broad preselection, not confirmation of the published case criteria."
+            },
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "prefill": [],
+        "tests": [
+          {
+            "answers": {
+              "used_amazon": true
+            },
+            "match": true
+          },
+          {
+            "answers": {
+              "used_amazon": false
+            },
+            "match": false
+          },
+          {
+            "answers": {
+              "used_amazon": null
+            },
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "c7a97a3f-7704-535b-8c70-a8c9f87ede9f",
+      "company_id": "4ae21f2f-eacd-5f48-ba19-ab652457f599",
+      "slug_de": "vodafone-festnetz-preiserhoehung-2023",
+      "slug_en": "vodafone-fixed-line-increase-2023",
+      "content": {
+        "title_de": "Vodafone: Festnetz-Preiserhöhung 2023",
+        "title_en": "Vodafone: 2023 fixed-line increase",
+        "summary_de": "Der vzbv berichtete über eine Sammelklage zur Erhöhung laufender Internet- und Telefonverträge um fünf Euro. Die gelesene Seite trägt den Stand Dezember 2025.",
+        "summary_en": "The vzbv reported collective proceedings concerning a five-euro increase on existing internet and telephone contracts. The page read is dated December 2025.",
+        "conditions_de": "Die Quelle unterscheidet Vodafone GmbH, Vodafone West GmbH und Vodafone Deutschland GmbH. Mobilfunk ist nicht automatisch derselbe Fall.",
+        "conditions_en": "The source distinguishes Vodafone GmbH, Vodafone West GmbH and Vodafone Deutschland GmbH. Mobile contracts are not automatically the same case.",
+        "limitations_de": "Der heutige Verfahrensstand, offene Anmeldung und Frist sind nicht bestätigt. Deshalb nur Information, keine persönliche Prüfung oder Berechnung.",
+        "limitations_en": "Current proceedings, open registration and deadline are unconfirmed. Information only; no personal check or calculation.",
+        "next_step_de": "Prüfen Sie die aktuelle Veröffentlichung des vzbv und Ihren Vertragspartner. Treffen Sie keine Fristentscheidung anhand des historischen Seitenstands.",
+        "next_step_en": "Check the vzbv’s current publication and your contracting entity. Do not make deadline decisions from the historical page date.",
+        "kind": "information",
+        "confirmation": "confirmed",
+        "process_status": "unknown",
+        "indexing_approved": false
+      },
+      "sources": [
+        {
+          "publisher": "Verbraucherzentrale",
+          "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/sammelklage-gegen-vodafone-jetzt-anmelden-89496",
+          "access": "read",
+          "read_at": "2026-10-30T12:38:21Z",
+          "page_date": "2025-12-01",
+          "event_date": "2023-11-13",
+          "evidence_note": "Historical collective proceedings and contracting entities read. Current register/source unavailable, not assumed open."
+        }
+      ],
+      "actions": [
+        {
+          "label_de": "Aktuellen Stand bei der klagenden Verbraucherorganisation prüfen",
+          "label_en": "Check the current status with the consumer organisation bringing the case",
+          "official_url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/sammelklage-gegen-vodafone-jetzt-anmelden-89496",
+          "availability": "unknown",
+          "deadlines": []
+        }
+      ],
+      "check_definition": {},
+      "discovery_profile": {
+        "schema_version": 1,
+        "service_ids": [
+          "2fa23996-52d9-5a6f-9f8e-3a38e8ab9951"
+        ],
+        "company_ids": [
+          "4ae21f2f-eacd-5f48-ba19-ab652457f599"
+        ],
+        "product_ids": [],
+        "legal_entity_ids": [],
+        "questions": {
+          "used_vodafone": 1
+        },
+        "criteria": [
+          {
+            "condition": {
+              "op": "eq",
+              "question": "used_vodafone",
+              "value": true
+            },
+            "explanation": {
+              "de": "Ein Unternehmensbezug ist nur eine grobe Vorauswahl, keine Bestätigung der veröffentlichten Fallbedingungen.",
+              "en": "A company connection is only a broad preselection, not confirmation of the published case criteria."
+            },
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "prefill": [],
+        "tests": [
+          {
+            "answers": {
+              "used_vodafone": true
+            },
+            "match": true
+          },
+          {
+            "answers": {
+              "used_vodafone": false
+            },
+            "match": false
+          },
+          {
+            "answers": {
+              "used_vodafone": null
+            },
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "2cce31da-6f81-518d-9979-828f1cead236",
+      "company_id": "4d5c25b2-a2d4-59a3-93d7-dba4e2d7d25f",
+      "slug_de": "bhw-jahresentgelt-ansparphase",
+      "slug_en": "bhw-annual-fee-savings-phase",
+      "content": {
+        "title_de": "BHW: Jahresentgelt in der Ansparphase",
+        "title_en": "BHW: annual fee during the savings phase",
+        "summary_de": "Der BGH beanstandete 2022 eine BHW-Klausel zum Jahresentgelt in der Ansparphase. Daraus folgt keine Aussage über jede Bauspargebühr.",
+        "summary_en": "In 2022 the BGH rejected a BHW annual-fee clause during the savings phase. This does not determine every building-savings fee.",
+        "conditions_de": "Entscheidend sind die konkrete Klausel und Vertragsphase. Darlehens- und Abschlussgebühren sind getrennt zu betrachten.",
+        "conditions_en": "The exact clause and contract phase matter. Loan and initial arrangement fees need separate consideration.",
+        "limitations_de": "Keine automatische Berechnung oder Beurteilung persönlicher Verjährung. Neuere LBS-Verfahren werden nicht als BHW-Urteil dargestellt.",
+        "limitations_en": "No automatic calculation or assessment of personal limitation periods. Later LBS proceedings are not presented as a BHW judgment.",
+        "next_step_de": "Vergleichen Sie die Quellenangaben mit Ihrer Klausel und holen Sie bei Unklarheiten qualifizierte Beratung ein.",
+        "next_step_en": "Compare the source with your clause and obtain qualified advice where unclear.",
+        "kind": "information",
+        "confirmation": "confirmed",
+        "process_status": "decided",
+        "indexing_approved": false
+      },
+      "sources": [
+        {
+          "publisher": "Verbraucherzentrale",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/bau-und-immobilienfinanzierung/bausparkassenentgelte-unzulaessig-so-fordern-sie-kontogebuehren-zurueck-10855",
+          "access": "read",
+          "read_at": "2026-10-30T12:38:21Z",
+          "page_date": "2026-08-07",
+          "event_date": "2022-11-15",
+          "evidence_note": "BHW XI ZR 551/21, saving-phase annual fee; distinct from other fees and LBS proceedings."
+        }
+      ],
+      "actions": [
+        {
+          "label_de": "Aktuellen Stand bei der klagenden Verbraucherorganisation prüfen",
+          "label_en": "Check the current status with the consumer organisation bringing the case",
+          "official_url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/bau-und-immobilienfinanzierung/bausparkassenentgelte-unzulaessig-so-fordern-sie-kontogebuehren-zurueck-10855",
+          "availability": "unknown",
+          "deadlines": []
+        }
+      ],
+      "check_definition": {},
+      "discovery_profile": {
+        "schema_version": 1,
+        "service_ids": [
+          "a168c915-3220-5786-a5b6-1f3b446eb03f"
+        ],
+        "company_ids": [
+          "4d5c25b2-a2d4-59a3-93d7-dba4e2d7d25f"
+        ],
+        "product_ids": [],
+        "legal_entity_ids": [],
+        "questions": {
+          "used_bhw": 1
+        },
+        "criteria": [
+          {
+            "condition": {
+              "op": "eq",
+              "question": "used_bhw",
+              "value": true
+            },
+            "explanation": {
+              "de": "Ein Unternehmensbezug ist nur eine grobe Vorauswahl, keine Bestätigung der veröffentlichten Fallbedingungen.",
+              "en": "A company connection is only a broad preselection, not confirmation of the published case criteria."
+            },
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "prefill": [],
+        "tests": [
+          {
+            "answers": {
+              "used_bhw": true
+            },
+            "match": true
+          },
+          {
+            "answers": {
+              "used_bhw": false
+            },
+            "match": false
+          },
+          {
+            "answers": {
+              "used_bhw": null
+            },
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc9167cc-373d-5d2a-98b4-7ff5f6d138fa",
+      "company_id": "9d33d4e4-3c15-57a3-95ab-ba3e860038e4",
+      "slug_de": "eon-fernwaerme-preisklauseln",
+      "slug_en": "eon-district-heating-price-clauses",
+      "content": {
+        "title_de": "E.ON Fernwärme: Urteil und geschlossenes Register",
+        "title_en": "E.ON district heating: judgment and closed register",
+        "summary_de": "Das OLG Hamm entschied am 12. Oktober 2026 zu Preisformeln in drei Versorgungsgebieten. Der vzbv kündigte eine Revision wegen weiterer Gebiete an.",
+        "summary_en": "On 12 October 2026 the Hamm court ruled on price formulas in three supply areas. The vzbv announced an appeal concerning other areas.",
+        "conditions_de": "Genannt werden Erkrath-Hochdahl, Hamburg-Lohbrügge-Nord und Schwalbach-Limes. Nicht jeder E.ON-Vertrag fällt darunter.",
+        "conditions_en": "The named areas are Erkrath-Hochdahl, Hamburg-Lohbrügge-Nord and Schwalbach-Limes. This does not cover every E.ON contract.",
+        "limitations_de": "Das Register schloss am 14. September 2026. Keine offene Anmeldung, rechtskräftige Gesamtlösung oder individuelle Auszahlung wird behauptet.",
+        "limitations_en": "The register closed on 14 September 2026. No open registration, final comprehensive outcome or individual payout is asserted.",
+        "next_step_de": "Lesen Sie die aktuellen Hinweise des vzbv; prüfen Sie Gebiet und bereits erfolgte Anmeldung gesondert.",
+        "next_step_en": "Read the vzbv’s current guidance; separately check your supply area and any existing registration.",
+        "kind": "information",
+        "confirmation": "confirmed",
+        "process_status": "decided",
+        "indexing_approved": false
+      },
+      "sources": [
+        {
+          "publisher": "Verbraucherzentrale Bundesverband",
+          "url": "https://www.vzbv.de/urteile/sammelklage-urteil-preiserhoehungen-von-eon-fernwaerme-rechtswidrig",
+          "access": "read",
+          "read_at": "2026-10-30T12:38:21Z",
+          "page_date": "2026-10-12",
+          "event_date": "2026-10-12",
+          "evidence_note": "OLG Hamm 2 VKl 1/23, three supply areas, announced appeal and registration closed 14 September 2026 read."
+        }
+      ],
+      "actions": [
+        {
+          "label_de": "Aktuellen Stand bei der klagenden Verbraucherorganisation prüfen",
+          "label_en": "Check the current status with the consumer organisation bringing the case",
+          "official_url": "https://www.vzbv.de/urteile/sammelklage-urteil-preiserhoehungen-von-eon-fernwaerme-rechtswidrig",
+          "availability": "unknown",
+          "deadlines": []
+        },
+        {
+          "label_de": "Anmeldung zum Register (geschlossen)",
+          "label_en": "Register registration (closed)",
+          "official_url": "",
+          "availability": "closed",
+          "deadlines": [
+            {
+              "precision": "date",
+              "date": "2026-09-14",
+              "timezone": "Europe/Berlin",
+              "source_index": 0,
+              "confirmation": "confirmed"
+            }
+          ]
+        }
+      ],
+      "check_definition": {},
+      "discovery_profile": {
+        "schema_version": 1,
+        "service_ids": [
+          "cdc69d34-3a2c-5ee1-8bc1-c60febfc61a7"
+        ],
+        "company_ids": [
+          "9d33d4e4-3c15-57a3-95ab-ba3e860038e4"
+        ],
+        "product_ids": [],
+        "legal_entity_ids": [],
+        "questions": {
+          "used_eon": 1
+        },
+        "criteria": [
+          {
+            "condition": {
+              "op": "eq",
+              "question": "used_eon",
+              "value": true
+            },
+            "explanation": {
+              "de": "Ein Unternehmensbezug ist nur eine grobe Vorauswahl, keine Bestätigung der veröffentlichten Fallbedingungen.",
+              "en": "A company connection is only a broad preselection, not confirmation of the published case criteria."
+            },
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "prefill": [],
+        "tests": [
+          {
+            "answers": {
+              "used_eon": true
+            },
+            "match": true
+          },
+          {
+            "answers": {
+              "used_eon": false
+            },
+            "match": false
+          },
+          {
+            "answers": {
+              "used_eon": null
+            },
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "6845f800-11be-5629-8861-2d27c8734936",
+      "company_id": "45d3d010-be83-5c85-a52b-0241f2052aaa",
+      "slug_de": "commerzbank-verwahrentgelt",
+      "slug_en": "commerzbank-custody-fee",
+      "content": {
+        "title_de": "Commerzbank: Verwahrentgelt-Klauseln",
+        "title_en": "Commerzbank: custody-fee clauses",
+        "summary_de": "Die Verbraucherzentrale ordnet das BGH-Verfahren XI ZR 183/23 zu Commerzbank-Verwahrentgelten ein. Kontotyp und Klausel bleiben wichtig.",
+        "summary_en": "The consumer organisation explains BGH case XI ZR 183/23 concerning Commerzbank custody fees. Account type and clause remain important.",
+        "conditions_de": "Vergleichen Sie ausschließlich tatsächlich berechnete Verwahrentgelte und die eigene Vereinbarung. Andere Bankgebühren sind ein anderes Thema.",
+        "conditions_en": "Compare only custody fees actually charged and your own agreement. Other bank fees are a separate matter.",
+        "limitations_de": "Die aktuelle Seite behandelt mehrere Banken. Keine pauschale Rückzahlung oder individuelle Verjährungsbewertung; daher kein Rechner.",
+        "limitations_en": "The current article covers several banks. No blanket refund or individual limitation assessment; therefore no calculator.",
+        "next_step_de": "Prüfen Sie die genaue Entscheidung und Ihre Unterlagen mit einer qualifizierten Beratungsstelle, wenn die Zuordnung unklar bleibt.",
+        "next_step_en": "If the match remains unclear, review the exact decision and your records with a qualified advice service.",
+        "kind": "information",
+        "confirmation": "confirmed",
+        "process_status": "decided",
+        "indexing_approved": false
+      },
+      "sources": [
+        {
+          "publisher": "Verbraucherzentrale",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/wegweisendes-bghurteil-klauseln-zu-negativzinsen-unzulaessig-103264",
+          "access": "read",
+          "read_at": "2026-10-30T12:38:21Z",
+          "page_date": "2026-08-14",
+          "event_date": "2025-02-04",
+          "evidence_note": "Commerzbank XI ZR 183/23 read; account type, clause and limitation not generalized."
+        }
+      ],
+      "actions": [
+        {
+          "label_de": "Aktuellen Stand bei der klagenden Verbraucherorganisation prüfen",
+          "label_en": "Check the current status with the consumer organisation bringing the case",
+          "official_url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/wegweisendes-bghurteil-klauseln-zu-negativzinsen-unzulaessig-103264",
+          "availability": "unknown",
+          "deadlines": []
+        }
+      ],
+      "check_definition": {},
+      "discovery_profile": {
+        "schema_version": 1,
+        "service_ids": [
+          "a168c915-3220-5786-a5b6-1f3b446eb03f"
+        ],
+        "company_ids": [
+          "45d3d010-be83-5c85-a52b-0241f2052aaa"
+        ],
+        "product_ids": [],
+        "legal_entity_ids": [],
+        "questions": {
+          "used_commerzbank": 1
+        },
+        "criteria": [
+          {
+            "condition": {
+              "op": "eq",
+              "question": "used_commerzbank",
+              "value": true
+            },
+            "explanation": {
+              "de": "Ein Unternehmensbezug ist nur eine grobe Vorauswahl, keine Bestätigung der veröffentlichten Fallbedingungen.",
+              "en": "A company connection is only a broad preselection, not confirmation of the published case criteria."
+            },
+            "source_indexes": [
+              0
+            ]
+          }
+        ],
+        "prefill": [],
+        "tests": [
+          {
+            "answers": {
+              "used_commerzbank": true
+            },
+            "match": true
+          },
+          {
+            "answers": {
+              "used_commerzbank": false
+            },
+            "match": false
+          },
+          {
+            "answers": {
+              "used_commerzbank": null
+            },
+            "match": null
+          }
+        ]
+      }
+    }
+  ]
+}

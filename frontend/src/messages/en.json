@@ -1,0 +1,46 @@
+{
+  "language": "Language",
+  "skip": "Skip to content",
+  "home": "Home",
+  "region": "For consumers in Germany",
+  "stage": "Free information",
+  "eyebrow": "A clearer picture. An informed next step.",
+  "headline": "Possible refunds. Put into perspective.",
+  "intro": "Free orientation on published consumer cases in Germany: compare factual criteria, read sources and review possible next steps.",
+  "approachLink": "Our approach",
+  "note": "Information and checks are available without an account. An optional account stores only explicitly selected checks and companies. Emails and usage statistics are separate choices.",
+  "principleLabel": "What you should be able to rely on",
+  "principleTitle": "A source is a starting point. An explanation makes it useful.",
+  "principleBody": "An ongoing proceeding, published conditions and an actual payment are different things. Those differences should remain clear.",
+  "principles": [
+    "Traceable sources and review dates",
+    "Proceedings and deadlines kept distinct",
+    "No promise of a refund"
+  ],
+  "approachTitle": "How AnspruchRadar helps",
+  "approachIntro": "A clear path from your first question to the official next step.",
+  "steps": [
+    {
+      "title": "Find connections",
+      "text": "Connect companies, products and published cases while keeping different contracts distinct."
+    },
+    {
+      "title": "Understand the criteria",
+      "text": "Short questions compare your answers with published factual criteria. Unknown information stays unknown."
+    },
+    {
+      "title": "Choose your next step",
+      "text": "Sources, limitations and official information help you decide how to proceed."
+    }
+  ],
+  "footer": "Guidance for Germany · German and English",
+  "limit": "Information does not replace an individual legal assessment.",
+  "unavailableTitle": "Temporarily limited availability",
+  "unavailableBody": "Part of the service is temporarily unavailable. You can reload the page.",
+  "retry": "Try again",
+  "notFoundTitle": "This page could not be found.",
+  "notFoundBody": "The address may be incomplete, or this page may not be available here yet.",
+  "backHome": "Back to home",
+  "errorTitle": "The page could not be loaded.",
+  "errorBody": "Please try again. When you return, check the current state in your account."
+}

@@ -1,0 +1,23 @@
+# Use together with compose.yaml and an explicit, separate Compose project name.
+services:
+  backend:
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.local
+      PUBLIC_ORIGIN: http://localhost:${TEST_APP_PORT:-18080}
+  worker:
+    environment:
+      PUBLIC_ORIGIN: http://localhost:${TEST_APP_PORT:-18080}
+  worker-auth:
+    environment:
+      PUBLIC_ORIGIN: http://localhost:${TEST_APP_PORT:-18080}
+  worker-news:
+    environment:
+      PUBLIC_ORIGIN: http://localhost:${TEST_APP_PORT:-18080}
+  beat:
+    environment:
+      PUBLIC_ORIGIN: http://localhost:${TEST_APP_PORT:-18080}
+  frontend:
+    environment:
+      PUBLIC_ORIGIN: http://localhost:${TEST_APP_PORT:-18080}
+  gateway:
+    ports: !override ["127.0.0.1:${TEST_APP_PORT:-18080}:8080"]

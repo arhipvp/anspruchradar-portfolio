@@ -1,0 +1,46 @@
+{
+  "language": "Sprache",
+  "skip": "Zum Inhalt",
+  "home": "Startseite",
+  "region": "Für Verbraucher in Deutschland",
+  "stage": "Kostenlose Orientierung",
+  "eyebrow": "Mehr Überblick. Bessere nächste Schritte.",
+  "headline": "Mögliche Rückzahlungen. Verständlich eingeordnet.",
+  "intro": "Kostenlose Orientierung zu veröffentlichten Verbraucherfällen in Deutschland: Vergleichen Sie sachliche Bedingungen, lesen Sie Quellen und prüfen Sie mögliche nächste Schritte.",
+  "approachLink": "Unser Ansatz",
+  "note": "Informationen und Prüfungen sind ohne Konto zugänglich. Ein freiwilliges Konto speichert nur ausdrücklich ausgewählte Prüfungen und Unternehmen. E-Mails und Nutzungsstatistik wählen Sie getrennt.",
+  "principleLabel": "Worauf Sie sich verlassen können",
+  "principleTitle": "Eine Quelle ist der Anfang. Eine Erklärung macht sie nützlich.",
+  "principleBody": "Ein laufendes Verfahren, veröffentlichte Bedingungen und eine tatsächliche Auszahlung sind unterschiedliche Dinge. Diese Unterschiede sollen sichtbar bleiben.",
+  "principles": [
+    "Quellen und Prüfdatum nachvollziehbar",
+    "Verfahrensstand und Fristen getrennt",
+    "Keine Zusage einer Rückzahlung"
+  ],
+  "approachTitle": "So hilft AnspruchRadar",
+  "approachIntro": "Ein verständlicher Weg von der ersten Frage zum offiziellen nächsten Schritt.",
+  "steps": [
+    {
+      "title": "Zusammenhänge finden",
+      "text": "Unternehmen, Produkte und veröffentlichte Fälle zusammenführen, ohne unterschiedliche Verträge gleichzusetzen."
+    },
+    {
+      "title": "Bedingungen verstehen",
+      "text": "Kurze Fragen vergleichen Ihre Angaben mit veröffentlichten sachlichen Kriterien. Unbekanntes bleibt unbekannt."
+    },
+    {
+      "title": "Bewusst weitergehen",
+      "text": "Quellen, Einschränkungen und offizielle Informationen helfen bei der Auswahl des nächsten Schritts."
+    }
+  ],
+  "footer": "Orientierung für Deutschland · Deutsch und Englisch",
+  "limit": "Information ersetzt keine individuelle rechtliche Prüfung.",
+  "unavailableTitle": "Vorübergehend eingeschränkt erreichbar",
+  "unavailableBody": "Ein Teil des Dienstes ist momentan nicht erreichbar. Sie können die Seite erneut laden.",
+  "retry": "Erneut versuchen",
+  "notFoundTitle": "Diese Seite wurde nicht gefunden.",
+  "notFoundBody": "Die Adresse ist möglicherweise unvollständig oder die Seite ist hier noch nicht verfügbar.",
+  "backHome": "Zur Startseite",
+  "errorTitle": "Die Seite konnte nicht geladen werden.",
+  "errorBody": "Bitte versuchen Sie es erneut. Prüfen Sie nach der Rückkehr den aktuellen Stand im Konto."
+}

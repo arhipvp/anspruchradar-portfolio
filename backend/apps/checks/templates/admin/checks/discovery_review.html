@@ -1,0 +1,22 @@
+{% extends "admin/base_site.html" %}
+{% block extrastyle %}{{ block.super }}<style>
+.translations { display:grid; grid-template-columns:repeat(2,minmax(0,1fr));gap:24px }
+pre,p { white-space:pre-wrap;overflow-wrap:anywhere }
+article { border-top:1px solid var(--hairline-color);padding-block:16px }
+@media(max-width:700px){.translations{grid-template-columns:1fr}}
+</style>{% endblock %}
+{% block content %}
+<p>Preview does not publish. Discovery selects candidates; it does not confirm rights or calculate money.</p>
+{% if errors %}<div class="errornote"><h2>Publication blocked</h2>{% for error in errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
+<h2>Services · DE/EN</h2>{% for service in definition.services %}<p>{{ service.id }} · {{ service.label.de }} / {{ service.label.en }}</p>{% endfor %}
+<h2>Questions, branches and complete paths</h2>
+{% for node in nodes %}<article><h3>{{ node.id }} · {{ node.type }} {{ node.answer_type }}</h3>
+<div class="translations"><section lang="de"><p>{{ node.label.de }}{{ node.explanation.de }}</p><p>{{ node.help.de }}</p>{% for option in node.options %}<p>{{ option.value }} · {{ option.label.de }}</p>{% endfor %}</section>
+<section lang="en"><p>{{ node.label.en }}{{ node.explanation.en }}</p><p>{{ node.help.en }}</p>{% for option in node.options %}<p>{{ option.value }} · {{ option.label.en }}</p>{% endfor %}</section></div>
+<pre>{{ node.semantic }}</pre><pre>{{ node.condition }}</pre>
+<p>Next: {{ node.next }} · true: {{ node.on_true }} · false: {{ node.on_false }} · unknown: {{ node.on_unknown }}</p></article>{% endfor %}
+<h2>Definition diff</h2><pre>{{ diff|default:"No changes." }}</pre>
+<h2>Structure and golden scenarios</h2><pre>{{ structure }}</pre>
+{% if can_publish %}<h2>Confirm publication</h2><form method="post">{% csrf_token %}{{ form.as_p }}<input type="submit" value="Confirm discovery publication"></form>{% endif %}
+<h2>Immutable publication history</h2><ul>{% for row in history %}<li>{{ row.created_at }} · revision {{ row.revision.number }} · {{ row.actor }} · {{ row.reason }}</li>{% empty %}<li>No publications.</li>{% endfor %}</ul>
+{% endblock %}

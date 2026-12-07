@@ -1,0 +1,307 @@
+{
+  "updated": "2026-11-01",
+  "de": {
+    "notice": {
+      "title": "Impressum",
+      "intro": "Diese lokale Portfolio-Demo verwendet fiktive Kontaktangaben. Bitte keine persönlichen Daten eingeben.",
+      "sections": [
+        {
+          "title": "Anbieter",
+          "paragraphs": [
+            "Demo-Redaktion AnspruchRadar\nBeispielweg 0 (fiktiv)\n00000 Musterstadt\nDeutschland",
+            "E-Mail: support@anspruchradar.example.org. Für Datenschutzanfragen, technische Probleme und Beschwerden verwenden Sie bitte diese Adresse. Senden Sie keine Ausweiskopien, Vertragsunterlagen oder besonderen personenbezogenen Daten ohne vorherige Abstimmung."
+          ]
+        },
+        {
+          "title": "Redaktionelle Verantwortung",
+          "paragraphs": [
+            "Verantwortlich für die redaktionellen Inhalte ist Demo-Redaktion AnspruchRadar unter der oben genannten Anschrift. Veröffentlichungen und wesentliche Änderungen werden menschlich bestätigt. Technische Hilfsmittel können bei der Vorbereitung unterstützen."
+          ]
+        },
+        {
+          "title": "Art des Angebots",
+          "paragraphs": [
+            "AnspruchRadar ist ein kostenloses Informationsangebot zu veröffentlichten Verbraucherfällen in Deutschland. Es gibt keine Zahlungen, kostenpflichtigen Abonnements, Werbung oder entgeltliche Vermittlung. AnspruchRadar ist keine Kanzlei, Verbraucherzentrale, Behörde oder Vertretung eines der genannten Unternehmen. Die Nennung eines Unternehmens bedeutet keine Zusammenarbeit oder Empfehlung."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "intro": "Diese lokale Portfolio-Demo verwendet fiktive Kontaktangaben. Bitte keine persönlichen Daten eingeben. Version: anspruchradar-terms-2026-11-01-v2.",
+      "sections": [
+        {
+          "title": "Angebot und Grenzen",
+          "paragraphs": [
+            "Anbieter ist Demo-Redaktion AnspruchRadar, Beispielweg 0 (fiktiv), 00000 Musterstadt, Deutschland; support@anspruchradar.example.org. Das Angebot ist kostenlos. Es entstehen keine Abonnements, Zahlungs- oder Vertretungspflichten.",
+            "Die Fragen vergleichen Ihre Angaben mit ausdrücklich veröffentlichten sachlichen Bedingungen. Ein vorläufig passendes Ergebnis stellt keinen Anspruch fest. Ein nicht passendes oder unvollständiges Ergebnis schließt andere Rechte nicht aus. Es erfolgt keine individuelle rechtliche Beurteilung, Vertragsauslegung oder Prüfung von Verjährung, Beweisen und persönlichen Fristen.",
+            "Eine Berechnung zeigt ausschließlich die angegebene Rechenmethode mit Ihren Eingaben und ihren Grenzen. Sie ist keine Forderungsberechnung oder Zahlungszusage. AnspruchRadar reicht keine Anträge ein, führt keine Verfahren und kontrolliert keine individuellen Fristen. Bei rechtlichen Fragen oder drohenden Fristen wenden Sie sich rechtzeitig an eine qualifizierte Beratungsstelle oder Rechtsanwältin beziehungsweise einen Rechtsanwalt."
+          ]
+        },
+        {
+          "title": "Quellen und Aktualität",
+          "paragraphs": [
+            "Beiträge nennen Quellen, Stand der Überprüfung und bekannte Einschränkungen. Ein veröffentlichtes Urteil, ein laufendes Verfahren, eine offene Anmeldemöglichkeit und eine tatsächliche Auszahlung sind unterschiedliche Sachverhalte. Unbekannte Angaben bleiben unbekannt. Prüfen Sie vor eigenen Schritten die verlinkte Originalquelle und Ihren konkreten Vertrag.",
+            "Der Betreiber bemüht sich um nachvollziehbare Inhalte und korrigiert erkannte Fehler. Eine vollständige, jederzeit aktuelle Abdeckung aller Fälle wird nicht zugesagt. Externe Angebote werden von ihren jeweiligen Anbietern verantwortet; gesetzliche Prüf- und Handlungspflichten des Betreibers bleiben bestehen."
+          ]
+        },
+        {
+          "title": "Konto und Mitteilungen",
+          "paragraphs": [
+            "Das Konto richtet sich ausschließlich an volljährige Personen. Bei der Registrierung erklären Sie, mindestens 18 Jahre alt zu sein, und akzeptieren diese Bedingungen. Ein Geburtsdatum oder Identitätsnachweis wird hierfür nicht angefordert; die Erklärung ist keine Altersverifikation. Öffentliche Beiträge können ohne Konto gelesen werden.",
+            "Gespeichert wird erst nach ausdrücklicher Bestätigung. Historische Prüfungen bleiben Aufzeichnungen des damaligen Stands. Eine gespeicherte Firma bestätigt keinen Vertrag. E-Mails über bestätigte Ereignisse und Fristen sind getrennt freiwillig wählbar und ersetzen keine eigene Fristenkontrolle. Der Mailtransport kann verspätet sein oder scheitern. Eine bereits begonnene Übertragung lässt sich nicht zurückrufen.",
+            "Schützen Sie Ihr Passwort. Zugriff auf fremde Daten, missbräuchliche Automatisierung und die Störung des Dienstes sind unzulässig. Bei konkretem Missbrauch kann der Betreiber Funktionen vorläufig beschränken, den Sachverhalt prüfen und eine Beschwerde über support@anspruchradar.example.org bearbeiten. Datenschutzrechte bleiben erhalten."
+          ]
+        },
+        {
+          "title": "Hinweise an die Redaktion",
+          "paragraphs": [
+            "Die Hinweisfunktion dient Quellen und sachlichen Fehlern. Sie bietet keine Einzelfallberatung. Senden Sie keine personenbezogenen oder besonders sensiblen Angaben, Zugangsdaten oder Dokumente. Eine Empfangsbestätigung bestätigt nur die Speicherung des Hinweises. Sie begründet keine Zusage einer Antwort, Veröffentlichung, Bearbeitungsfrist oder automatischen Anlage eines Falls."
+          ]
+        },
+        {
+          "title": "Haftung",
+          "paragraphs": [
+            "Der Betreiber haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit sowie bei schuldhafter Verletzung von Leben, Körper oder Gesundheit. Unberührt bleiben zwingende gesetzliche Haftung, insbesondere nach dem Produkthaftungsgesetz, eine ausdrücklich übernommene Garantie und arglistig verschwiegene Mängel.",
+            "Bei leicht fahrlässiger Verletzung einer wesentlichen Vertragspflicht ist die Haftung auf den bei Vertragsschluss vorhersehbaren, vertragstypischen Schaden begrenzt. Wesentlich ist eine Pflicht, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags erst ermöglicht und auf deren Einhaltung Sie regelmäßig vertrauen dürfen. Im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen, soweit gesetzlich zulässig. Die vorstehenden zwingenden Ausnahmen gelten auch hier.",
+            "Diese Regelung entzieht Ihnen keine zwingenden gesetzlichen Rechte und enthält keine Zusage, dass Haftung unter allen Umständen ausgeschlossen wäre."
+          ]
+        },
+        {
+          "title": "Beendigung und Änderungen",
+          "paragraphs": [
+            "Sie können die Nutzung jederzeit kostenlos beenden. Verifizierte Kontoinhaber können in den Einstellungen ihre Daten exportieren und nach erneuter Authentifizierung die Schließung bestätigen. Für Redaktionskonten und geschützte redaktionelle Historie gilt ein gesonderter Betreiberprozess. Einzelheiten zu Speicherung und Löschung stehen in den Datenschutzhinweisen.",
+            "Änderungen werden mit einem neuen Stand kenntlich gemacht. Eine neue optionale Datenverarbeitung setzt die dafür erforderliche neue Erlaubnis voraus. Zwingendes Verbraucherrecht und gesetzliche Gerichtsstände bleiben unberührt; ein ausschließlicher Gerichtsstand wird nicht vereinbart."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutzhinweise",
+      "intro": "Diese lokale Portfolio-Demo verwendet fiktive Kontaktangaben. Bitte keine persönlichen Daten eingeben.",
+      "sections": [
+        {
+          "title": "Verantwortlicher und Kontakt",
+          "paragraphs": [
+            "Verantwortlich ist Demo-Redaktion AnspruchRadar, Beispielweg 0 (fiktiv), 00000 Musterstadt, Deutschland; support@anspruchradar.example.org. Kontaktieren Sie uns für Datenschutzanfragen und Beschwerden. Wir verlangen nur die Angaben, die zur angemessenen Prüfung Ihrer Berechtigung erforderlich sind."
+          ]
+        },
+        {
+          "title": "Seitenabruf, Sicherheit und notwendiger Speicher",
+          "paragraphs": [
+            "Für die Übertragung und Absicherung verarbeitet der Server IP-Adresse, Zeitpunkt, angeforderte Adresse und technische Verbindungsangaben. Grundlage ist Art. 6 Abs. 1 Buchst. f DSGVO: unser Interesse an einem sicheren, erreichbaren Informationsangebot. Schriftarten und Oberflächenressourcen werden selbst ausgeliefert. Es gibt keine Werbetracker, Google Analytics oder Zählpixel in E-Mails.",
+            "Notwendig sind insbesondere der CSRF-Schutz, die angemeldete Sitzung und die Speicherung einer ausdrücklichen Statistikablehnung. Die Sitzung gilt grundsätzlich höchstens 14 Tage; der CSRF-Cookie höchstens ein Jahr. ar_measurement_denied enthält nur eine Ablehnung, keine Messkennung, und gilt höchstens 90 Tage. Die Sprache steht in der Adresse. Notwendiger Zugriff auf den Gerätespeicher erfolgt im Rahmen von § 25 Abs. 2 TDDDG; optionale Statistik nur nach der gesonderten Erlaubnis.",
+            "Ein nicht gespeicherter Arbeitsstand bleibt im Arbeitsspeicher der Registerkarte und geht beim Neuladen oder Schließen verloren. Erst beim ausdrücklich angeforderten Speichern werden Angaben für die Anmeldung vorübergehend im Sitzungsspeicher dieser Registerkarte gehalten, höchstens 24 Stunden nutzbar; ein abgelaufener Eintrag wird beim nächsten Lesen verworfen. Für das Ausführen einer Prüfung werden nur ihre strukturierten Antworten an den eigenen Server gesendet. Er speichert sie nicht als persönliche Prüfung, solange Sie das Speichern nicht ausdrücklich bestätigen. Technische Fehlermeldungen sollen keine Antworten, Passwörter oder geheimen Links enthalten.",
+            "Missbrauchszähler verwenden einen serverseitigen HMAC der Clientadresse und laufen automatisch ab. Der eigene Hinweiszähler gilt zehn Minuten; weitere Schutzlimits sind kurzzeitig. Die Kennungen dienen nicht der Nutzungsstatistik. Eigene technische Anwendungsprotokolle werden spätestens nach 14 Tagen rotiert; bei Erreichen von Größenlimits früher. Für separate Infrastrukturprotokolle des Hosters gelten dessen Informationen."
+          ]
+        },
+        {
+          "title": "Konto, gespeicherte Inhalte und Sicherheit",
+          "paragraphs": [
+            "Für das freiwillige Konto verarbeiten wir E-Mail-Adresse, kryptografischen Passwortprüfwert, Verifizierungs- und Sicherheitsstatus, Zeitpunkte, Sprache, Ihre Erklärung zur Volljährigkeit und die akzeptierte Bedingungsversion. Hinzu kommen nur ausdrücklich gespeicherte Unternehmen, Prüfungen mit Antworten und historischen Ergebnissen sowie Mitteilungen und E-Mail-Auswahlen. Grundlage ist Art. 6 Abs. 1 Buchst. b DSGVO für die angeforderten Kontofunktionen; Sicherheit und Missbrauchsschutz beruhen zusätzlich auf Buchst. f.",
+            "Gespeicherte Prüfungen, Hinweistext und ausstehende E-Mail-Inhalte werden mit getrennten Schlüsseln verschlüsselt. Der redaktionelle Zugriff ist auf berechtigte Mitarbeitende beschränkt. Passwörter und Schlüssel sind kein Bestandteil Ihres Datenexports.",
+            "Aktive Konten und ausdrücklich gespeicherte Prüfungen oder Unternehmen werden nicht allein wegen des Alters der Aufzeichnung gelöscht. Sie können gespeicherte Inhalte selbst entfernen. Nach bestätigter Kontoschließung werden der Zugriff aller Sitzungen entzogen, noch nicht begonnene E-Mails abgebrochen und die personenbezogenen Daten der Hauptdatenbank innerhalb von 24 Stunden zur Löschung bearbeitet. Bereits begonnene E-Mails können noch eintreffen. Eine Störung kann die Bearbeitung verzögern; offene und überfällige Aufträge bleiben für den Betreiber erkennbar."
+          ]
+        },
+        {
+          "title": "E-Mails und Kontakt",
+          "paragraphs": [
+            "Registrierung, Passwortwiederherstellung und angeforderte Sicherheitsfunktionen benötigen Kontomails auf Grundlage von Art. 6 Abs. 1 Buchst. b beziehungsweise f DSGVO. Nachrichten zu bestätigten Ereignissen und Quellenfristen werden nur nach Ihrer gesonderten Auswahl versandt; Grundlage ist Ihre Einwilligung nach Buchst. a. Sie können jede Auswahl im Radar oder über den bestätigten Abmeldelink widerrufen. Die Rechtmäßigkeit der früheren Verarbeitung bleibt unberührt.",
+            "Empfängeradresse, Versandstatus, Wiederholungskennung und begrenzte Diagnose dienen der Zustellung und Fehlervermeidung. Detaillierte Zustelldiagnosen werden nach 30 Tagen bereinigt. Für die Mitteilungshistorie und gegen erneuten Versand verbleiben minimale Status- und Zuordnungsmerkmale, solange die zugehörige Kontofunktion besteht. Ein SMTP-Erfolg bestätigt die Annahme durch den Mailtransport, nicht das tatsächliche Lesen oder den Eingang beim Empfänger.",
+            "Wenn Sie support@anspruchradar.example.org schreiben, verarbeiten wir Ihre selbst übermittelten Angaben zur Bearbeitung der Anfrage, je nach Gegenstand nach Buchst. b oder f. Verzichten Sie auf unnötige persönliche und besondere Daten. Abgeschlossene normale Supportanfragen werden nach 90 Tagen entfernt. Bei einem konkreten Rechtsstreit oder einer zwingenden Aufbewahrungspflicht ist eine erforderliche, zweckgebundene längere Speicherung möglich; betroffene Daten werden hierfür beschränkt."
+          ]
+        },
+        {
+          "title": "Hinweise an die Redaktion",
+          "paragraphs": [
+            "Das Formular erfasst einen HTTP(S)-Link und eine Beschreibung mit jeweils höchstens 2000 Zeichen sowie Sprache, Wiederholungskennung und Bearbeitungsstatus. Es gibt kein Kontakt- oder Dateifeld, keine öffentliche Liste und keine automatische Veröffentlichung. Der Server ruft die gemeldete Adresse nicht ab. Grundlage ist Art. 6 Abs. 1 Buchst. f DSGVO: sachliche Hinweise prüfen und Fehler berichtigen.",
+            "Senden Sie keine persönlichen Daten, Angaben etwa zu Gesundheit oder politischen Ansichten, Dokumente oder Zugangsdaten. Unbeabsichtigt übermittelte private oder besondere Inhalte werden für keine Profilbildung verwendet und können durch berechtigte Redaktion entfernt werden. Hinweise werden spätestens 90 Tage nach ihrem Abschluss gelöscht. Für eine Anfrage zur Entfernung können Sie die Empfangskennung nennen; die Berechtigung wird angemessen geprüft."
+          ]
+        },
+        {
+          "title": "Freiwillige eigene Nutzungsstatistik",
+          "paragraphs": [
+            "Die Statistik wird erst nach einer gesonderten positiven Auswahl unter Nutzungsstatistik aktiviert. Sie ist für Personen ab 18 Jahren vorgesehen; vor Erlaubnis wird eine entsprechende Erklärung abgefragt. Ablehnung beschränkt das Produkt nicht. Grundlage sind Art. 6 Abs. 1 Buchst. a DSGVO und § 25 Abs. 1 TDDDG. Vor Erlaubnis entsteht keine Statistikkennung und es werden keine Ereignisse für einen späteren Versand vorgemerkt.",
+            "Für Gäste wird danach der signierte Cookie ar_analytics für höchstens 90 Tage angelegt; bei Konten gilt ein eigener Kontext. Die lokale Kennung wird nicht an den getrennten eigenen Empfänger Portfolio Analytics übertragen: Er erhält ein eigenes HMAC-Pseudonym. Gasthistorie wird nicht mit einem Konto verbunden. Wir erfassen Öffnung eines neuen Prüfablaufs, erste tatsächliche Handlung, angezeigtes abgeschlossenes Ergebnis sowie Fehler oder Abbruch getrennt. Übermittelt werden stabile Ereignis- und Ablaufkennungen, serverseitige Empfangszeit, Szenario, Ereignisart, Sprache und die technische Herkunft als Browser oder Konto. Es werden keine Antworten, E-Mails, Beträge, vollständigen Seitenadressen oder IP-Adressen an diesen Empfänger gesendet.",
+            "Eine neue Erlaubnis während einer Prüfung gilt erst für die nächste neue Prüfung. Anmeldung, Abmeldung und Kontowechsel beenden die Messung des laufenden Ablaufs. Ereignisse warten bei Ausfall höchstens 23 Stunden auf Lieferung. Detaillierte Ereignisse beim Empfänger bleiben höchstens 90 Tage; zusammengefasste Tageswerte ohne Personenkennung höchstens 24 Monate. Lokale abgeschlossene Übertragungsaufträge werden nach sieben Tagen entfernt.",
+            "Sie können unten unter Nutzungsstatistik die Erlaubnis widerrufen und die Löschung der zugehörigen Messdaten anfordern. Das stoppt die Erfassung im Browser sofort und stellt serverseitig einen dauerhaften Löschauftrag ein; bei Störung wird die noch ausstehende Bestätigung angezeigt. Bereits begonnene Übertragungen können vorher noch enden. Nach erneuter Erlaubnis wird ein neues Pseudonym verwendet. Minimale Nachweise des Widerrufs und Sperrmerkmale zum Wiederholungsschutz bleiben 35 Tage bestehen. Personenbezogene Messdaten werden gelöscht, sobald der eigene Empfänger den Auftrag erfolgreich verarbeitet; bei Ausfall wird wiederholt. Anonyme Summen müssen nicht rückwirkend einer Person zugeordnet werden."
+          ]
+        },
+        {
+          "title": "Empfänger, Orte und Sicherungen",
+          "paragraphs": [
+            "Diese Demo wird lokal ausgeführt. Lokale Nachrichten verbleiben in der Testumgebung.",
+            "Kontomails werden an Ihren selbst gewählten E-Mail-Anbieter übertragen. Wählen Sie einen Anbieter außerhalb des EWR, kann dessen Zustellung eine entsprechende Verarbeitung auslösen. Es gibt keine automatische Übermittlung von Prüfantworten oder Messdaten an diesen Anbieter. Externe Links öffnen Sie selbst; deren Anbieter verarbeiten den dadurch ausgelösten Abruf nach ihren eigenen Informationen.",
+            "Verschlüsselte Anwendungskopien haben ein Aufbewahrungsfenster von 30 Tagen. Darin können gelöschte Daten bis zum Ablauf enthalten bleiben; sie sind nicht im laufenden Produkt verfügbar. Minimale Lösch- und Widerrufsanweisungen werden 35 Tage getrennt vorgehalten und vor dem Öffnen einer Wiederherstellung erneut angewandt. Ist ihre Vollständigkeit nicht nachgewiesen, bleibt die wiederhergestellte Umgebung geschlossen. Aufbewahrung in einer Kopie ist keine Wiedererteilung einer Einwilligung."
+          ]
+        },
+        {
+          "title": "Minderjährige und besondere Daten",
+          "paragraphs": [
+            "Konto und optionale Statistik richten sich an Volljährige. Wir erheben kein Geburtsdatum und bieten kein Elternfreigabeverfahren. Eine Volljährigkeitserklärung verifiziert das Alter nicht. Wird ein minderjähriges Konto oder eine unzulässige Verarbeitung bekannt, prüft der Betreiber die Einschränkung und erforderliche Löschung; eigene Datenschutzrechte bleiben bestehen. Das Formular und die Prüfungen sind nicht für Gesundheitsdaten oder andere besondere Kategorien nach Art. 9 DSGVO bestimmt. Unverlangte solche Angaben werden nicht zur Erstellung von Profilen ausgewertet.",
+            "Die automatischen Ergebnisse sind sachliche Vorauswahlen und Rechenhilfen. Sie treffen keine rechtlich oder ähnlich erheblich wirkende Entscheidung über eine Person. Es gibt keine Bonitätsprüfung, Werbeprofile oder Weitergabe von Leads."
+          ]
+        },
+        {
+          "title": "Ihre Rechte",
+          "paragraphs": [
+            "Nach den gesetzlichen Voraussetzungen können Sie Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen. Einer Verarbeitung aufgrund berechtigter Interessen können Sie aus Gründen Ihrer besonderen Situation widersprechen. Einwilligungen können Sie mit Wirkung für die Zukunft widerrufen. Für Kontodaten gibt es nach erneuter Authentifizierung einen JSON-Export; weitere Anliegen und anonyme Hinweise bearbeiten wir nach angemessener Zuordnungsprüfung über support@anspruchradar.example.org.",
+            "Wir beantworten Datenschutzanfragen grundsätzlich innerhalb eines Monats und informieren über gesetzlich zulässige Verlängerungen. Sie können sich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg. Die Angabe erforderlicher Kontodaten ist freiwillig; ohne diese Daten sind Kontofunktionen nicht möglich. Öffentliches Lesen und die Nutzung der Prüfungen bleiben ohne Konto und ohne Statistik möglich."
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "notice": {
+      "title": "Legal notice",
+      "intro": "This local portfolio demo uses fictional contact details. Please do not enter personal data.",
+      "sections": [
+        {
+          "title": "Provider",
+          "paragraphs": [
+            "Demo-Redaktion AnspruchRadar\nBeispielweg 0 (fiktiv)\n00000 Musterstadt\nGermany",
+            "Email: support@anspruchradar.example.org. Use this address for privacy requests, technical issues and complaints. Please do not send identity documents, contracts or special-category personal data without prior agreement."
+          ]
+        },
+        {
+          "title": "Editorial responsibility",
+          "paragraphs": [
+            "Demo-Redaktion AnspruchRadar, at the address above, is responsible for editorial content. Publication and material changes require human confirmation. Technical tools may assist with preparation."
+          ]
+        },
+        {
+          "title": "Nature of the service",
+          "paragraphs": [
+            "AnspruchRadar provides free information about published consumer cases in Germany. There are no payments, paid subscriptions, advertising or paid referrals. AnspruchRadar is not a law firm, consumer advice centre, public authority or representative of any company mentioned. Naming a company does not imply cooperation or endorsement."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "intro": "This local portfolio demo uses fictional contact details. Please do not enter personal data. Version: anspruchradar-terms-2026-11-01-v2.",
+      "sections": [
+        {
+          "title": "Service and limits",
+          "paragraphs": [
+            "The provider is Demo-Redaktion AnspruchRadar, Beispielweg 0 (fiktiv), 00000 Musterstadt, Germany; support@anspruchradar.example.org. The service is free. It creates no subscription, payment or representation obligation.",
+            "The questions compare your answers with explicitly published factual criteria. A preliminary match does not establish a legal entitlement. A non-match or incomplete result does not rule out other rights. The service does not provide individual legal assessment, interpret contracts or examine limitation periods, evidence or personal deadlines.",
+            "A calculation shows only the stated arithmetic using your inputs and subject to its limits. It is not a legally assessed claim amount or a promise of payment. AnspruchRadar does not submit applications, conduct proceedings or monitor individual deadlines. For legal questions or approaching deadlines, contact a qualified advice service or lawyer in good time."
+          ]
+        },
+        {
+          "title": "Sources and currency",
+          "paragraphs": [
+            "Articles identify sources, review dates and known limitations. A published judgment, ongoing proceedings, open registration and an actual payment are different facts. Unknown information remains unknown. Check the original linked source and your own contract before taking action.",
+            "The provider works towards transparent information and corrects errors that become known. Complete and continuously current coverage of all cases is not promised. External services are the responsibility of their respective providers; the operator's mandatory legal duties to review and act remain unaffected."
+          ]
+        },
+        {
+          "title": "Accounts and notifications",
+          "paragraphs": [
+            "Accounts are intended exclusively for adults. On registration, you declare that you are at least 18 and accept these terms. No date of birth or identity document is requested for this purpose; this declaration does not verify age. Public articles can be read without an account.",
+            "Information is saved only after explicit confirmation. Saved checks remain historical records. Saving a company does not confirm a contract. Emails about confirmed events and source deadlines are separate optional choices and do not replace your own deadline monitoring. Email transport may be delayed or fail. A transmission that has already started cannot be recalled.",
+            "Protect your password. Accessing other people's data, abusive automation and disrupting the service are prohibited. Where there is specific misuse, the operator may temporarily restrict functions, review the facts and handle a complaint through support@anspruchradar.example.org. Privacy rights remain unaffected."
+          ]
+        },
+        {
+          "title": "Editorial reports",
+          "paragraphs": [
+            "The reporting feature is for sources and factual errors, not individual advice. Do not send personal or special-category data, credentials or documents. A receipt confirms only that the report was stored. It does not promise a reply, publication, processing deadline or automatic creation of a case."
+          ]
+        },
+        {
+          "title": "Liability",
+          "paragraphs": [
+            "The provider's liability is unlimited for intent and gross negligence and for culpable injury to life, body or health. Mandatory statutory liability, particularly under the German Product Liability Act, expressly assumed guarantees and fraudulently concealed defects remain unaffected.",
+            "For a slightly negligent breach of an essential contractual duty, liability is limited to damage typical of the contract and foreseeable when the contract was concluded. An essential duty is one whose fulfilment makes proper performance of the contract possible and on whose observance you may ordinarily rely. In other respects, liability for slight negligence is excluded to the extent permitted by law. The mandatory exceptions above also apply here.",
+            "This provision does not remove mandatory statutory rights or represent that liability can be excluded in every circumstance."
+          ]
+        },
+        {
+          "title": "Ending use and changes",
+          "paragraphs": [
+            "You can stop using the service at any time, free of charge. Verified account holders can export their data in settings and confirm closure after recent reauthentication. Editorial accounts and protected editorial history require a separate operator process. The privacy notice explains storage and deletion.",
+            "Changes are identified by a new version date. New optional processing requires the appropriate new permission. Mandatory consumer law and statutory places of jurisdiction remain unaffected; no exclusive jurisdiction is imposed."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy notice",
+      "intro": "This local portfolio demo uses fictional contact details. Please do not enter personal data.",
+      "sections": [
+        {
+          "title": "Controller and contact",
+          "paragraphs": [
+            "The controller is Demo-Redaktion AnspruchRadar, Beispielweg 0 (fiktiv), 00000 Musterstadt, Germany; support@anspruchradar.example.org. Contact us for privacy requests and complaints. We request only the information needed to check your authority appropriately."
+          ]
+        },
+        {
+          "title": "Page delivery, security and necessary storage",
+          "paragraphs": [
+            "The server processes the IP address, time, requested address and technical connection details to deliver and protect the service. The basis is GDPR Article 6(1)(f): our interest in a secure and available information service. Fonts and interface assets are served by us. There are no advertising trackers, Google Analytics or email tracking pixels.",
+            "Necessary storage includes CSRF protection, signed-in sessions and an explicit statistics refusal. A session normally lasts at most 14 days; the CSRF cookie lasts at most one year. ar_measurement_denied contains only a refusal, not a measurement identifier, and lasts at most 90 days. Language is part of the URL. Necessary device storage falls within section 25(2) TDDDG; optional statistics require separate permission.",
+            "Unsaved working answers remain in the tab’s memory and are lost on reload or closure. Only an explicitly requested save creates a temporary sign-in handoff in that tab’s session storage, usable for at most 24 hours; an expired entry is discarded on the next read. Running a check sends only its structured answers to our server. They are not stored as a personal check unless you explicitly confirm saving. Technical errors should not contain answers, passwords or secret links.",
+            "Abuse counters use a server HMAC of the client address and expire automatically. The dedicated report counter lasts ten minutes; other protection limits are short-lived. These identifiers are not used for usage statistics. Our technical application logs rotate within 14 days, or earlier when size limits apply. Separate hosting infrastructure logs are covered by the host's information."
+          ]
+        },
+        {
+          "title": "Accounts, saved content and security",
+          "paragraphs": [
+            "For an optional account we process the email address, cryptographic password verifier, verification and security status, timestamps, language, your adult self-declaration and accepted terms version. We also process only explicitly saved companies, checks with answers and historical results, notifications and email choices. The basis is GDPR Article 6(1)(b) for requested account functions, with security and abuse prevention also based on point (f).",
+            "Saved checks, report content and pending email contents are encrypted using separate keys. Editorial access is restricted to authorized staff. Passwords and keys are excluded from your data export.",
+            "Active accounts and explicitly saved checks or companies are not deleted merely because the record is old. You can remove saved content yourself. Confirmed account closure revokes all session access, cancels emails that have not started and requests removal of personal data from the main database within 24 hours. Already-started emails may still arrive. A failure may delay processing; pending and overdue jobs remain visible to the operator."
+          ]
+        },
+        {
+          "title": "Email and contact",
+          "paragraphs": [
+            "Registration, password recovery and requested security features need account emails under GDPR Article 6(1)(b) or (f). Messages about confirmed events and source deadlines are sent only following your separate choice under consent, point (a). You can withdraw each choice in Radar or through the confirmed unsubscribe link. Prior lawful processing remains unaffected.",
+            "The recipient address, delivery state, retry identifier and limited diagnostics support delivery and prevent repeat sending. Detailed delivery diagnostics are cleared after 30 days. Minimal state and linkage remain for notification history and deduplication while the relevant account function exists. SMTP acceptance confirms acceptance by the mail transport, not reading or arrival in the recipient's inbox.",
+            "When you write to support@anspruchradar.example.org, we process what you choose to send to handle your request, under point (b) or (f) depending on its subject. Avoid unnecessary personal or special-category information. Closed ordinary support requests are removed after 90 days. A specific legal dispute or mandatory retention obligation may justify necessary longer, purpose-limited retention with access restricted accordingly."
+          ]
+        },
+        {
+          "title": "Editorial reports",
+          "paragraphs": [
+            "The form collects an HTTP(S) link and description of up to 2000 characters each, language, an idempotency identifier and processing status. There is no contact or file field, public listing or automatic publication. The server does not fetch the submitted address. The basis is GDPR Article 6(1)(f): reviewing factual reports and correcting errors.",
+            "Do not send personal information, information such as health or political views, documents or credentials. Unintentionally submitted private or special-category content is not used for profiling and can be removed by authorized editors. Reports are deleted within 90 days after closure. For a removal request you may provide the receipt identifier; authority will be checked appropriately."
+          ]
+        },
+        {
+          "title": "Optional first-party usage statistics",
+          "paragraphs": [
+            "Statistics start only after a separate positive choice under Usage statistics. They are intended for people aged 18 or over; an adult self-declaration is requested before permission. Refusal does not restrict the product. The bases are GDPR Article 6(1)(a) and section 25(1) TDDDG. Before permission, no statistics identifier is created and no events are queued for later transmission.",
+            "For guests, the signed ar_analytics cookie is then created for at most 90 days; accounts have a separate context. The local identifier is not sent to the separate first-party receiver Portfolio Analytics, which receives its own HMAC pseudonym. Guest history is not linked to an account. We separately record opening a new check flow, the first real action, a displayed completed result, an error or cancellation. Payloads contain stable event and flow identifiers, the server receipt time, scenario, event type, language and technical account/browser kind. Answers, emails, amounts, complete page addresses and IP addresses are not sent to that receiver.",
+            "Permission given during a check applies only to the next new check. Signing in, signing out or changing account ends measurement of the current flow. Events wait at most 23 hours for delivery during an outage. Detailed receiver events are kept for at most 90 days; daily aggregates without person identifiers for at most 24 months. Completed local delivery intents are removed after seven days.",
+            "Use Usage statistics below to withdraw permission and request deletion of the related measurements. This stops collection in the browser immediately and creates a durable server deletion request; an outage leaves an honest pending confirmation. Already-started transfers may finish first. New permission creates a new pseudonym. Minimal withdrawal evidence and retry-blocking markers remain for 35 days. Personal measurement data is removed when the receiver successfully processes the request; failures are retried. Anonymous totals need not be linked back to a person."
+          ]
+        },
+        {
+          "title": "Recipients, locations and backups",
+          "paragraphs": [
+            "This demo runs locally. Demo messages remain in the local test environment.",
+            "Account emails go to your chosen email provider. Choosing a provider outside the EEA may cause corresponding processing through delivery. Check answers and measurement data are not automatically sent to that provider. You choose whether to open external links; their providers process the resulting request under their own notices.",
+            "Encrypted application backups have a 30-day retention window. Deleted data may remain in them until expiry and is unavailable in the live product. Minimal deletion and withdrawal instructions are separately retained for 35 days and reapplied before opening a restored application. If their completeness cannot be demonstrated, the restored environment stays closed. A backup does not renew consent."
+          ]
+        },
+        {
+          "title": "Minors and special-category data",
+          "paragraphs": [
+            "Accounts and optional statistics are intended for adults. We collect no date of birth and provide no parental permission procedure. An adult declaration does not verify age. If a minor's account or unlawful processing becomes known, the operator reviews restriction and necessary erasure; the individual's privacy rights remain intact. The form and checks are not intended for health data or other GDPR Article 9 categories. Unsolicited information of this kind is not used to build profiles.",
+            "Automated results provide factual preselection and arithmetic assistance. They do not make legally or similarly significant decisions about a person. There are no credit checks, advertising profiles or lead sales."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "paragraphs": [
+            "Subject to the legal conditions, you can request access, correction, erasure, restriction and portability. You can object to processing based on legitimate interests for reasons relating to your particular situation. Consent can be withdrawn for the future. A JSON account export is available after recent reauthentication; other requests and anonymous reports are handled through support@anspruchradar.example.org after an appropriate attribution check.",
+            "We normally respond to privacy requests within one month and explain legally permitted extensions. You can complain to a data protection supervisory authority, including the Baden-Württemberg Commissioner for Data Protection and Freedom of Information. Providing necessary account data is voluntary; without it, account features cannot operate. Public reading and checks remain available without an account and without statistics."
+          ]
+        }
+      ]
+    }
+  }
+}

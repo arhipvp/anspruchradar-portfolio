@@ -1,0 +1,117 @@
+name: anspruchradar-local
+x-backend: &backend
+  image: anspruchradar-backend:local
+  environment: &backend-env
+    DJANGO_SETTINGS_MODULE: config.settings.local
+    DATABASE_URL: postgresql://local:local@db:5432/anspruchradar
+    PUBLIC_ORIGIN: http://localhost:8080
+    CELERY_BROKER_URL: redis://valkey:6379/0
+    CELERY_RESULT_BACKEND: redis://valkey:6379/1
+    RUFF_CACHE_DIR: /tmp/ruff
+    PYTEST_ADDOPTS: -o cache_dir=/tmp/anspruchradar-pytest-cache
+  read_only: true
+  tmpfs: [/tmp]
+  networks: [internal]
+services:
+  db:
+    image: postgres:17-alpine@sha256:eee6c6e1b0894fa4fe0075eb054af9fd1cf39a35321c2d4110626cfe506411fb
+    environment:
+      POSTGRES_USER: local
+      POSTGRES_PASSWORD: local
+      POSTGRES_DB: anspruchradar
+    volumes: [postgres-data:/var/lib/postgresql/data]
+    networks: [internal]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -h 127.0.0.1 -U local -d anspruchradar"]
+      start_period: 120s
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  valkey:
+    image: valkey/valkey:8-alpine@sha256:081c2f5cb575efc901aa80ff9cdbd1ec6a301682fd35e1ebb4b0990a4a4a8507
+    networks: [internal]
+    healthcheck:
+      test: [CMD, valkey-cli, ping]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  mailpit:
+    image: axllent/mailpit:latest@sha256:0790692be935ea4420d085694f7985b1f692ca6a8771ab0e0bd8ba75ac180498
+    networks: [internal]
+  backend:
+    <<: *backend
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: development
+    command: [sh, -c, "uv run --no-sync python manage.py migrate --noinput && exec uv run --no-sync gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 2 --access-logfile /dev/null"]
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/ready/', timeout=4)"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  worker:
+    <<: *backend
+    command: [uv, run, --no-sync, celery, -A, config, worker, --loglevel, WARNING, --concurrency, '1']
+    depends_on:
+      backend: {condition: service_healthy}
+      valkey: {condition: service_healthy}
+  worker-auth:
+    <<: *backend
+    command: [uv, run, --no-sync, celery, -A, config, worker, -Q, auth, --loglevel, WARNING, --concurrency, '1']
+    depends_on:
+      backend: {condition: service_healthy}
+      valkey: {condition: service_healthy}
+  worker-news:
+    <<: *backend
+    command: [uv, run, --no-sync, celery, -A, config, worker, -Q, notifications, --loglevel, WARNING, --concurrency, '1']
+    depends_on:
+      backend: {condition: service_healthy}
+      valkey: {condition: service_healthy}
+  beat:
+    <<: *backend
+    command: [uv, run, --no-sync, celery, -A, config, beat, --loglevel, WARNING, --schedule, /tmp/celerybeat-schedule]
+    depends_on:
+      backend: {condition: service_healthy}
+      valkey: {condition: service_healthy}
+  frontend:
+    image: anspruchradar-frontend:local
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      BACKEND_INTERNAL_URL: http://backend:8000
+      ACCOUNTS_ENABLED: '1'
+      SIGNALS_ENABLED: '1'
+      ANALYTICS_ENABLED: '1'
+      PUBLIC_ORIGIN: http://localhost:8080
+    networks: [internal]
+    read_only: true
+    tmpfs: [/tmp, /app/.next/cache]
+    depends_on:
+      backend: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://localhost:3000/de/').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+  gateway:
+    image: nginx:stable-alpine@sha256:47928bf67eb62a1863cb08d9ecb52d3e704304ba614eaee17884204677702951
+    ports: ["127.0.0.1:${APP_PORT:-8080}:8080"]
+    volumes: ["./ops/nginx.conf:/etc/nginx/conf.d/default.conf:ro"]
+    networks: [internal, edge]
+    depends_on:
+      frontend: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, wget, -q, --spider, http://127.0.0.1:8080/health/live/]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+networks:
+  edge:
+  internal:
+    internal: true
+volumes:
+  postgres-data:

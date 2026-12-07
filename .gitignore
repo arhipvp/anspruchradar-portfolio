@@ -1,0 +1,39 @@
+# Internal instructions and working materials remain available locally.
+AGENTS.md
+AGENTS.override.md
+**/AGENTS.md
+**/AGENTS.override.md
+.local/
+
+# Secrets and local environment; a sanitized example may be tracked later.
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+.venv/
+venv/
+
+# Generated artifacts; no blanket exclusion of Markdown product files.
+node_modules/
+.next/
+.astro/
+dist/
+build/
+coverage/
+.cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+playwright-report/
+test-results/
+.coverage
+htmlcov/
+.uv-cache/
+celerybeat-schedule*
+*.log
+Thumbs.db
+.DS_Store

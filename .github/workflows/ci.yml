@@ -1,0 +1,77 @@
+name: CI
+on:
+  push:
+    branches: [main, 'codex/**']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+jobs:
+  foundation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      E2E_BASE_URL: http://localhost:18080
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9 # v7
+        with:
+          version: '0.11.23'
+          python-version: '3.13'
+      - name: Install locked dependencies
+        run: |
+          uv sync --frozen --project backend
+          npm ci --prefix frontend
+      - name: Source and contract checks
+        run: |
+          python ops/check_artifacts.py
+          python -m unittest discover -s ops -p 'test_*.py'
+          cd backend
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run python manage.py check
+          uv run python manage.py spectacular --file ../docs/api/openapi.yaml --validate --fail-on-warn
+          cd ../frontend
+          npm run api:check
+          npm run auth:check
+          npm run typecheck
+          npm run lint
+          npm run test:unit
+          npm run build
+          cd ..
+          git diff --exit-code -- docs/api/openapi.yaml
+      - name: Build and start isolated test stack
+        run: |
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml config --quiet
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml up --build -d --wait --wait-timeout 180
+      - name: PostgreSQL, migrations and real service smoke
+        run: |
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml exec -T backend uv run --no-sync python manage.py check
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml exec -T backend uv run --no-sync python manage.py makemigrations --check --dry-run
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml exec -T -e DJANGO_SETTINGS_MODULE=config.settings.test backend uv run --no-sync pytest
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml exec -T backend uv run --no-sync python manage.py smoke_services
+          docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml exec -T -e DJANGO_SETTINGS_MODULE=config.settings.production -e DJANGO_SECRET_KEY=synthetic-ci-security-check-only-not-a-production-secret-0123456789 -e PUBLIC_ORIGIN=https://example.test -e DJANGO_ALLOWED_HOSTS=example.test backend uv run --no-sync python manage.py check --deploy --fail-level WARNING
+      - name: Browser scenarios and actual dependency failures
+        run: |
+          cd frontend
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+          cd ..
+          python ops/verify_failures.py
+          python ops/verify_measurement.py
+      - name: Check runtime image contents
+        run: |
+          docker build --target runtime -f backend/Dockerfile -t anspruchradar-backend:runtime .
+          python ops/check_artifacts.py --image anspruchradar-backend:runtime --image anspruchradar-frontend:local
+      - name: Stop isolated test stack
+        if: always()
+        run: docker compose -p anspruchradar-test -f compose.yaml -f compose.test.yaml down

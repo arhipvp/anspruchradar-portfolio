@@ -1,0 +1,18 @@
+# Disposable, internal synthetic SMTP fault testing; never a production override.
+services:
+  smtp-fault:
+    image: python:3.13-slim@sha256:d98cc29d3266e535dd9da1099688d9cb3ca4753813571e071763d17725460962
+    environment:
+      NOTIFICATION_QA: isolated-synthetic-only
+    command: [python, -B, /qa/smtp_fault.py]
+    volumes: ["./ops/smtp_fault.py:/qa/smtp_fault.py:ro"]
+    networks: [internal]
+    read_only: true
+    tmpfs: [/tmp]
+    depends_on:
+      mailpit: {condition: service_started}
+  worker-news:
+    environment:
+      DELIVERY_SMTP_HOST: smtp-fault
+    depends_on:
+      smtp-fault: {condition: service_started}
